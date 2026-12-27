@@ -2,89 +2,172 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Psikoloji Akıllı Ders Notları</title>
 <meta name="description" content="Psikoloji 2. sınıf ders notları, vize ve final.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='21' width='26' height='7' rx='1.5' fill='%23b3343c'/%3E%3Crect x='6' y='13' width='22' height='7' rx='1.5' fill='%232b579b'/%3E%3Crect x='4' y='5' width='21' height='7' rx='1.5' fill='%23e0a526'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2314171f'/%3E%3Cpath d='M18 76h64M20 71c16-2 17-42 30-42s14 40 30 42' fill='none' stroke='%23ffd35c' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-@font-face{font-family:Bricolage;src:url(fonts/bricolage-grotesque-latin.woff2) format('woff2');font-weight:200 800;font-display:swap}
-@font-face{font-family:Bricolage;src:url(fonts/bricolage-grotesque-latin-ext.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1EFF,U+20A0-20C0}
-@font-face{font-family:Figtree;src:url(fonts/figtree-latin.woff2) format('woff2');font-weight:300 900;font-display:swap}
-@font-face{font-family:Figtree;src:url(fonts/figtree-latin-ext.woff2) format('woff2');font-weight:300 900;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1EFF,U+20A0-20C0}
-:root{color-scheme:light;--bg:#e9edf1;--yuz:#fff;--ink:#18212c;--soluk:#566373;--cizgi:#cbd3dc;--masa:#b9c3ce}
-:root[data-tema=koyu]{color-scheme:dark;--bg:#12171d;--yuz:#1c232c;--ink:#e9eef4;--soluk:#9ba8b7;--cizgi:#303a46;--masa:#35404d}
+@font-face{font-family:Outfit;src:url(fonts/outfit-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Outfit;src:url(fonts/outfit-latin-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1EFF,U+20A0-20C0}
+:root{color-scheme:light;--z:#fff;--k:#f0f2f6;--t:#14171f;--s:#565e6d;--c:#dfe3ea;--v:#14171f;--on:#000;--a:#ffd35c;--ks:1}
+:root[data-tema=koyu]{color-scheme:dark;--z:#101318;--k:#1c212a;--t:#eef1f6;--s:#a4adbc;--c:#2f3743;--v:#262d39;--on:#fff}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.5 Figtree,system-ui,sans-serif;min-height:100dvh}
-button,a{font:inherit;color:inherit}
-button{border:0;background:none;cursor:pointer;text-align:left}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.kap{max-width:680px;margin:auto;padding:18px 20px 40px;min-height:100dvh;display:flex;flex-direction:column}
-.ust{display:flex;justify-content:space-between;align-items:center;min-height:44px}
-.ust button{min-height:44px;color:var(--soluk);font-weight:600}
-.ust button:hover{color:var(--ink)}
-.ust .tema{margin-left:auto}
-main{flex:1;display:flex;flex-direction:column}
-h1,h2{font-family:Bricolage,Figtree,sans-serif;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(2.4rem,10vw,4rem);line-height:1;margin:clamp(20px,6vh,56px) 0 12px}
-.alt{color:var(--soluk);margin-bottom:clamp(28px,6vh,56px)}
-/* kitap yığını */
-.yigin{display:grid;gap:3px;border-bottom:6px solid var(--masa);padding-bottom:0}
-.kitap{--k:0px;width:calc(100% - 26px);margin-left:var(--k);min-height:66px;padding:12px 18px;border-radius:5px 3px 3px 5px;background:var(--r);color:var(--y);display:flex;align-items:center;gap:14px;justify-content:space-between;transition:transform .18s ease-out;
- box-shadow:inset 0 2px 0 #ffffff30,inset 0 -3px 0 #00000026}
-.kitap:nth-child(2){--k:18px}.kitap:nth-child(3){--k:6px}.kitap:nth-child(4){--k:24px}.kitap:nth-child(5){--k:10px}
-.kitap:hover,.kitap:focus-visible{transform:translateX(10px)}
-.kitap b{font:650 1.08rem/1.2 Bricolage,sans-serif}
-.kitap span{font-size:.9rem;white-space:nowrap}
+html{font-size:16px}html[data-yazi=kucuk]{font-size:14.5px}html[data-yazi=buyuk]{font-size:18px}html[data-yazi=cok]{font-size:20px}
+body{background:var(--z);color:var(--t);font:400 1.05rem/1.4 Outfit,system-ui,sans-serif;min-height:100dvh;-webkit-tap-highlight-color:transparent}
+button,input,a{font:inherit;color:inherit}button{border:0;background:none;padding:0;text-align:left;cursor:pointer;transition:background .15s}
+:focus-visible{outline:3px solid var(--t);outline-offset:2px}
+[hidden]{display:none!important}
+small{font-size:.92rem}b,h1,h2{font-weight:600}
+.kap{max-width:760px;min-height:100dvh;margin:auto;padding:16px 20px 112px;display:flex;flex-direction:column}
+main{flex:1}
+.g{fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}.g .f{fill:currentColor;stroke:none}
+.i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block;width:23px;height:23px;flex:none}
+.bs{display:flex;align-items:center;gap:12px;min-height:52px}
+.bs h1{font-size:1.42rem;line-height:1.12;letter-spacing:-.015em;flex:1}
+.yv{width:46px;height:46px;border-radius:50%;background:var(--k);display:grid;place-items:center;flex:none}
+h2{font-size:1.2rem;letter-spacing:-.01em;margin:28px 0 12px}
+.ara{position:relative;margin-top:16px}.ara .i{position:absolute;left:16px;top:15px;color:var(--s);width:22px}
+.ara input{width:100%;height:52px;border:0;border-radius:calc(16px*var(--ks));background:var(--k);padding:0 16px 0 48px}
+.ara input::placeholder{color:var(--s);opacity:1}
+.yok{color:var(--s);padding:10px 0}
+/* devam kartı */
+.de{display:grid;grid-template-columns:auto 1fr auto;gap:4px 16px;align-items:center;background:var(--v);color:#fff;border-radius:calc(24px*var(--ks));padding:18px;margin-top:14px;width:100%}
+.de .kp{width:62px;height:82px;border-radius:calc(8px*var(--ks)) calc(12px*var(--ks)) calc(12px*var(--ks)) calc(8px*var(--ks));background:var(--r);color:var(--y);padding:19px 9px;grid-row:1/3}
+.de span small{display:block;color:#c3c9d5}.de span b{display:block;font-size:1.16rem;line-height:1.2;margin:2px 0}
+.oy{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--a);color:#14171f}.oy svg{width:18px;margin-left:3px}
+.cu{grid-column:2/4;height:6px;border-radius:3px;background:#ffffff33;overflow:hidden}.cu i{display:block;height:100%;width:var(--o);background:var(--a);border-radius:3px}
+/* dersler */
+.iz{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dr{--b:color-mix(in srgb,var(--r) 15%,var(--z));--ic:color-mix(in srgb,var(--r) 82%,#000);background:var(--b);border-radius:calc(22px*var(--ks));padding:16px;min-height:174px;display:flex;flex-direction:column;line-height:1.2;position:relative;transition:background .15s}
+[data-tema=koyu] .dr{--ic:color-mix(in srgb,var(--r) 55%,#fff)}
+.dr:hover{background:color-mix(in srgb,var(--r) 27%,var(--z))}
+.dr>svg{width:44px;margin-bottom:auto;color:var(--ic)}
+[data-kutu=dolu] .dr{background:var(--r);color:var(--y);--ic:var(--y)}[data-kutu=dolu] .dr:hover{background:color-mix(in srgb,var(--r) 88%,#000)}
+.dr .ac{font-weight:600;margin:14px 0 10px}.dr .ac:after{content:"";position:absolute;inset:0;border-radius:inherit}
+.dr .ac:focus-visible{outline:0}.dr:has(.ac:focus-visible){outline:3px solid var(--t);outline-offset:2px}
+.ch{display:flex;gap:6px;min-height:32px}.ch button{position:relative;font-size:.9rem;font-weight:500;background:var(--z);color:var(--t);border-radius:calc(10px*var(--ks));padding:6px 12px}
+.ch button:hover{background:var(--t);color:var(--z)}.ch span{font-size:.92rem;padding-top:6px;opacity:.85}
+.dr:nth-child(5){grid-column:1/-1;min-height:150px}
+@media(min-width:640px){.iz{grid-template-columns:repeat(6,1fr)}.dr{grid-column:span 2;min-height:184px}.dr:nth-child(n+4){grid-column:span 3;min-height:184px}}
+.im{color:var(--s);font-size:.95rem;padding-top:34px}
 /* ders sayfası */
-.kapak{background:var(--r);color:var(--y);border-radius:6px;padding:28px 24px;margin:14px 0 28px;box-shadow:inset 0 -4px 0 #00000026}
-.kapak h2{font-size:clamp(1.6rem,6vw,2.3rem);line-height:1.1}
-h3{font:650 1.15rem Bricolage,sans-serif;margin:0 0 6px}
-.not{display:flex;align-items:center;gap:12px;border-top:1px solid var(--cizgi);padding:6px 0}
-.not:last-child{border-bottom:1px solid var(--cizgi)}
-.not .ac{flex:1;padding:10px 0;text-decoration:none}
-.not .ac b{display:block;font-weight:600}.not .ac:hover b{text-decoration:underline;text-underline-offset:3px}
-.not small{color:var(--soluk);font-size:.92rem}
-.indir{padding:10px 4px;color:var(--soluk);font-weight:600;text-decoration:none}.indir:hover{color:var(--ink)}
-section{margin-bottom:30px}
-.bos{color:var(--soluk)}
-footer{color:var(--soluk);font-size:.92rem;padding-top:36px}
-@media (prefers-reduced-motion:reduce){.kitap{transition:none}}
+.kapak{background:var(--r);color:var(--y);border-radius:calc(26px*var(--ks));padding:22px;margin-top:14px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.kapak svg{width:62px}.kapak b{font-size:1.7rem;line-height:1.08;letter-spacing:-.02em}
+.sg{display:flex;background:var(--k);border-radius:calc(16px*var(--ks));padding:5px;gap:4px}
+.sg button{flex:1;min-height:44px;padding:4px 6px;border-radius:calc(12px*var(--ks));text-align:center;font-weight:500;color:var(--s);line-height:1.15}
+.sg button[aria-pressed=true]{background:var(--v);color:#fff}[data-tema=koyu] .sg button[aria-pressed=true]{background:#eef1f6;color:#14171f}
+.not{display:flex;align-items:center;gap:14px;width:100%;background:var(--k);border-radius:calc(18px*var(--ks));padding:16px;margin-top:10px;text-decoration:none}.not:hover{background:var(--c)}
+.not span{flex:1;line-height:1.25}.not small{display:block;color:var(--s)}
+/* özelleştir ve ayarlar */
+.gr{padding:20px 0;border-bottom:1px solid var(--c)}.gr:last-child{border:0}
+.gr>b{display:block;margin-bottom:10px;font-weight:500}
+.st{display:flex;align-items:center;gap:16px;justify-content:space-between}.st>span{line-height:1.3}.st b{font-weight:500;display:block}.st small{color:var(--s)}
+.rk{display:flex;flex-wrap:wrap;gap:12px}.rk button{width:46px;height:46px;border-radius:50%;background:var(--x);color:#14171f;display:grid;place-items:center}
+.rk button[aria-pressed=true]{box-shadow:0 0 0 3px var(--z),0 0 0 6px var(--t)}.rk button:not([aria-pressed=true]) svg{display:none}
+.sw{width:58px;height:34px;border-radius:17px;background:var(--c);position:relative;flex:none}.sw:after{content:"";position:absolute;width:26px;height:26px;left:4px;top:4px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0005;transition:transform .18s}
+.sw[aria-checked=true]{background:var(--a)}.sw[aria-checked=true]:after{transform:translateX(24px);background:#14171f}
+.dg{background:var(--k);border-radius:calc(12px*var(--ks));padding:11px 16px;font-weight:500;white-space:nowrap;flex:none}.dg:hover{background:var(--c)}.dg.em{background:#c2303c;color:#fff}
+.on{pointer-events:none;padding-bottom:4px}
+/* sekmeler */
+.sk{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--z);border-top:1px solid var(--c);padding:6px 12px calc(6px + env(safe-area-inset-bottom))}
+.sk div{max-width:460px;margin:auto;display:flex}
+.sk button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:.86rem;font-weight:500;color:var(--s);padding:3px 0;line-height:1.2}
+.sk svg{box-sizing:content-box;padding:4px 18px;border-radius:16px;transition:background .15s}
+.sk [aria-current]{color:var(--t)}.sk [aria-current] svg{background:var(--a);color:#14171f}
+#ht{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--t);color:var(--z);border-radius:14px;padding:11px 18px;z-index:6;width:max-content;max-width:calc(100vw - 40px)}
+[data-hareket=yok] *{transition:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="kap">
-  <div class="ust"><button id="geri" hidden>← Dersler</button><button class="tema" id="tema"></button></div>
-  <main id="ana"></main>
-  <footer>Hazırlayan: Numan İsem</footer>
-</div>
+<div class="kap"><main id="ana"></main></div>
+<nav class="sk" aria-label="Sayfalar"><div id="sk"></div></nav>
+<div id="ht" role="status" hidden></div>
 <script src="notlar.js"></script>
 <script>
-const $=i=>document.getElementById(i), D=window.DERSLER;
+const $=i=>document.getElementById(i), D=window.DERSLER, bul=id=>D.find(d=>d.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const renk=d=>`style="--r:${d.renk};--y:${d.yazi}"`;
-let tema; try{tema=localStorage.getItem('adn-tema')}catch(e){}
-tema=tema||(matchMedia('(prefers-color-scheme:dark)').matches?'koyu':'acik');
-function temaKur(){document.documentElement.dataset.tema=tema;$('tema').textContent=tema==='koyu'?'Açık tema':'Koyu tema'}
-$('tema').onclick=()=>{tema=tema==='koyu'?'acik':'koyu';temaKur();try{localStorage.setItem('adn-tema',tema)}catch(e){}};
-function ciz(id){
-  const d=D.find(x=>x.id===id); $('geri').hidden=!d;
-  document.title=(d?d.ad+' | ':'')+'Psikoloji Akıllı Ders Notları';
-  if(!d){
-    $('ana').innerHTML=`<h1>Psikoloji<br>Akıllı Ders Notları</h1><p class="alt">2. sınıf, 1. dönem. Dersini seç, notunu aç.</p>
-    <nav class="yigin" aria-label="Dersler">${D.map(d=>`<button class="kitap" data-id="${d.id}" ${renk(d)}><b>${esc(d.ad)}</b><span>${d.notlar.length?d.notlar.length+' not':'Yakında'}</span></button>`).join('')}</nav>`;
-  }else{
-    const donem=[...new Set(d.notlar.map(n=>n.donem))];
-    $('ana').innerHTML=`<div class="kapak" ${renk(d)}><h2>${esc(d.ad)}</h2></div>`+
-    (donem.map(k=>`<section><h3>${esc(k)}</h3>${d.notlar.filter(n=>n.donem===k).map(n=>`<div class="not"><a class="ac" href="${esc(n.dosya)}" target="_blank" rel="noopener"><b>${esc(n.baslik)}</b>${n.sayfa?`<small>${n.sayfa} sayfa</small>`:''}</a><a class="indir" href="${esc(n.dosya)}" download aria-label="${esc(n.baslik)} indir">İndir</a></div>`).join('')}</section>`).join('')
-    ||'<p class="bos">Bu dersin notları yakında burada olacak.</p>');
-  }
-  scrollTo(0,0);
+const ad=d=>esc(d.ad).replace(/ I(?=$|:)/,'\u00a0I'), st=d=>`--r:${d.renk};--y:${d.yazi}`;
+const bellek={}, oku=(k,v)=>{try{return JSON.parse(localStorage.getItem('adn-'+k))??v}catch(e){return bellek[k]??v}}, yaz=(k,v)=>{bellek[k]=v;try{localStorage.setItem('adn-'+k,JSON.stringify(v))}catch(e){}};
+const VARS={tema:'cihaz',vurgu:'#ffd35c',yazi:'orta',kose:'yuvarlak',kutu:'acik',hareket:'var'}, AVARS={devam:true,donem:'Vize'};
+let oz={...VARS,...oku('ozel',{})}, ay={...AVARS,...oku('ayar',{})}, son=oku('son',window.ORNEK_SON||null);
+const kr=matchMedia('(prefers-color-scheme:dark)'), koyu=()=>oz.tema==='cihaz'?kr.matches:oz.tema==='koyu';
+function uygula(){const r=document.documentElement;r.dataset.tema=koyu()?'koyu':'acik';r.dataset.yazi=oz.yazi;r.dataset.kutu=oz.kutu;r.dataset.hareket=oz.hareket;r.style.setProperty('--a',oz.vurgu);r.style.setProperty('--ks',{keskin:0,az:.45,yuvarlak:1}[oz.kose])}
+kr.onchange=()=>{uygula();ciz()};
+const G={gelisim:'<circle cx="14" cy="76" r="8"/><circle cx="38" cy="68" r="16"/><circle cx="72" cy="54" r="26"/>',
+arastirma:'<circle cx="42" cy="42" r="28"/><path d="M63 63 88 88"/><circle class="f" cx="32" cy="50" r="4.5"/><circle class="f" cx="42" cy="40" r="4.5"/><circle class="f" cx="53" cy="32" r="4.5"/>',
+deneysel:'<path d="M20 72h60c-8-8-9-16-9-28a21 21 0 0 0-42 0c0 12-1 20-9 28Z"/><path d="M50 23v-9M42 82a9 9 0 0 0 16 0M10 38c1-9 4-15 9-20M90 38c-1-9-4-15-9-20"/>',
+sosyal:'<circle cx="50" cy="35" r="23"/><circle cx="34" cy="62" r="23"/><circle cx="66" cy="62" r="23"/>',
+istatistik:'<path d="M6 82h88M8 76c22-2 24-56 42-56s20 54 42 56"/><path d="M50 32v44M35 56v20M65 56v20"/>'};
+const g=id=>`<svg class="g" viewBox="0 0 100 100" aria-hidden="true">${G[id]}</svg>`;
+const ic=p=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`;
+const P={ay:'M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z',gunes:'M12 7.5a4.5 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9ZM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5',
+ara:'M11 4.500a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13ZM16 16l4.500 4.500',geri:'M15 5l-7 7 7 7',ok:'M9 5l7 7-7 7',tik:'M5 12.500l4.500 4.500L19 7.500',
+ders:'M12 6.500C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500ZM12 6.500V20',
+ozel:'M12 3.500C9 7.500 6 10.500 6 14.500a6 6 0 0 0 12 0C18 10.500 15 7.500 12 3.500ZM12 17.500a3 3 0 0 0 3-3',
+ayar:'M4 7h9M18.500 7H20M4 17h1.500M11 17h9M15.700 4.300a2.700 2.700 0 1 0 0 5.400 2.700 2.700 0 0 0 0-5.400ZM8.300 14.300a2.700 2.700 0 1 0 0 5.400 2.700 2.700 0 0 0 0-5.400Z'};
+const OY='<i class="oy"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M2 1.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.800l-14-8.500A1 1 0 0 0 2 1.500Z"/></svg></i>';
+const devamHtml=s=>{const d=bul(s.id);return `<button class="de" data-devam style="${st(d)}"><i class="kp">${g(d.id)}</i><span><small>Kaldığın yerden devam et</small><b>${ad(d)}</b><small>${esc(s.donem+' '+s.baslik.toLocaleLowerCase('tr'))}${s.sayfa?', sayfa '+s.sayfa:''}</small></span>${OY}${s.sayfa&&s.toplam?`<span class="cu" style="--o:${s.sayfa/s.toplam*100}%"><i></i></span>`:''}</button>`};
+const kutu=d=>{const k=['Vize','Final'].filter(x=>d.notlar.some(n=>n.donem===x));return `<div class="dr" data-ad="${esc(d.ad.toLocaleLowerCase('tr'))}" style="${st(d)}">${g(d.id)}<button class="ac" data-ders="${d.id}">${ad(d)}</button><div class="ch">${k.map(x=>`<button data-ders="${d.id}" data-donem="${x}" aria-label="${ad(d)} ${x}">${x}</button>`).join('')||'<span>Yakında</span>'}</div></div>`};
+const sg=(k,o,s)=>`<div class="sg">${o.map(([d,y])=>`<button data-sec="${k}" data-deg="${d}" aria-pressed="${d===s}">${y}</button>`).join('')}</div>`;
+const anahtar=(k,ac,b,a)=>`<div class="gr st"><span><b id="l-${k}">${b}</b><small>${a}</small></span><button class="sw" role="switch" aria-checked="${ac}" aria-labelledby="l-${k}" data-an="${k}"></button></div>`;
+const RENK=[['#ffd35c','Sarı'],['#ff9478','Mercan'],['#6fdca8','Yeşil'],['#7ebcff','Mavi'],['#c5abff','Lila'],['#ffa3cf','Pembe']];
+const S={
+dersler:()=>`<div class="bs"><h1>Psikoloji<br>Akıllı Ders Notları</h1><button class="yv" data-gece aria-label="${koyu()?'Açık temaya geç':'Koyu temaya geç'}">${ic(koyu()?P.gunes:P.ay)}</button></div>
+<div class="ara">${ic(P.ara)}<input type="search" placeholder="Ders ara" aria-label="Ders ara"></div>${son&&ay.devam&&bul(son.id)?devamHtml(son):''}
+<h2>Dersler</h2><div class="iz">${D.map(kutu).join('')}</div><p class="yok" hidden>Bu isimde ders yok.</p>
+<p class="im">Hazırlayanlar: Numan İsem ve Abdullah Muhammet Damar</p>`,
+ders:()=>{const d=bul(yer.id),l=d.notlar.filter(n=>n.donem===yer.donem);return `<div class="bs"><button class="yv" data-git="dersler" aria-label="Derslere dön">${ic(P.geri)}</button></div><div class="kapak" style="${st(d)}">${g(d.id)}<b>${ad(d)}</b></div><div style="margin-top:14px">${sg('yer',[['Vize','Vize'],['Final','Final']],yer.donem)}</div>
+${l.map(n=>`<a class="not" href="${esc(n.dosya)}" target="_blank" rel="noopener" data-not="${d.notlar.indexOf(n)}"><span><b>${esc(n.baslik)}</b>${n.sayfa?`<small>${n.sayfa} sayfa</small>`:''}</span>${ic(P.ok)}</a>`).join('')||`<p class="yok">${yer.donem} notları yakında burada olacak.</p>`}`},
+ozel:()=>`<div class="bs"><h1>Özelleştir</h1><button class="dg" data-ozsifir>Varsayılana dön</button></div>
+<div class="on" inert aria-hidden="true">${devamHtml(son||{id:'istatistik',donem:'Vize',baslik:'Ders Notu',sayfa:24,toplam:72})}<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">${D.slice(0,2).map(kutu).join('')}</div></div>
+<div class="gr"><b>Tema</b>${sg('tema',[['acik','Açık'],['koyu','Koyu'],['cihaz','Cihazla aynı']],oz.tema)}</div>
+<div class="gr"><b>Vurgu rengi</b><div class="rk">${RENK.map(([r,a])=>`<button style="--x:${r}" data-sec="vurgu" data-deg="${r}" aria-label="${a}" aria-pressed="${r===oz.vurgu}">${ic(P.tik)}</button>`).join('')}</div></div>
+<div class="gr"><b>Ders kutuları</b>${sg('kutu',[['acik','Açık renk'],['dolu','Dolu renk']],oz.kutu)}</div>
+<div class="gr"><b>Köşeler</b>${sg('kose',[['yuvarlak','Yuvarlak'],['az','Az yuvarlak'],['keskin','Keskin']],oz.kose)}</div>
+<div class="gr"><b>Yazı boyutu</b>${sg('yazi',[['kucuk','Küçük'],['orta','Orta'],['buyuk','Büyük'],['cok','Çok büyük']],oz.yazi)}</div>
+${anahtar('hareket',oz.hareket==='var','Geçiş animasyonları','Renk ve düğme geçişleri')}`,
+ayarlar:()=>`<div class="bs"><h1>Ayarlar</h1></div>
+${anahtar('devam',ay.devam,'Kaldığın yerden devam et','Ana sayfada son açtığın notu gösterir')}
+<div class="gr"><b>Ders açılınca önce gelsin</b>${sg('donem',[['Vize','Vize'],['Final','Final']],ay.donem)}</div>
+${document.fullscreenEnabled?`<div class="gr st"><span><b>Tam ekran</b><small>Tarayıcı çubuklarını gizler</small></span><button class="dg" data-tam>${document.fullscreenElement?'Çık':'Aç'}</button></div>`:''}
+<div class="gr st"><span><b>Kaldığın yeri sil</b><small>${son?'Sadece bu cihazdaki kayıt silinir':'Kayıtlı bir yer yok'}</small></span>${son?'<button class="dg" data-sil>Sil</button>':''}</div>
+<div class="gr"><b>Hakkında</b><p>Psikoloji 2. sınıf öğrencileri için hazırlanmış ücretsiz ders notları.</p><p style="margin-top:8px;color:var(--s)">Hazırlayanlar: Numan İsem ve Abdullah Muhammet Damar</p></div>`
+};
+let yer={s:'dersler'}, htz;
+const haber=m=>{$('ht').textContent=m;$('ht').hidden=false;clearTimeout(htz);htz=setTimeout(()=>$('ht').hidden=true,2600)};
+function ciz(){
+  if(!S[yer.s]||(yer.s==='ders'&&!bul(yer.id)))yer={s:'dersler'};
+  $('ana').innerHTML=S[yer.s]();
+  $('sk').innerHTML=[['dersler','Dersler','ders'],['ozel','Özelleştir','ozel'],['ayarlar','Ayarlar','ayar']].map(([s,a,i])=>`<button data-git="${s}" ${yer.s===s||(s==='dersler'&&yer.s==='ders')?'aria-current="page"':''}>${ic(P[i])}${a}</button>`).join('');
+  document.title=({ozel:'Özelleştir | ',ayarlar:'Ayarlar | ',ders:yer.id?bul(yer.id).ad+' | ':''}[yer.s]||'')+'Psikoloji Akıllı Ders Notları';
 }
-function git(id){try{history.pushState({id},'',id?'#'+id:location.pathname)}catch(e){} ciz(id)}
-$('ana').onclick=e=>{const b=e.target.closest('[data-id]');if(b)git(b.dataset.id)};
-$('geri').onclick=()=>git('');
-addEventListener('popstate',()=>ciz(location.hash.slice(1)));
-temaKur();ciz(location.hash.slice(1));
+const hash=()=>yer.s==='dersler'?location.pathname+location.search:'#'+(yer.s==='ders'?yer.id:yer.s);
+function git(y){yer=y;try{history.pushState(y,'',hash())}catch(e){}ciz();scrollTo(0,0)}
+const notAc=(id,i)=>{const n=bul(id).notlar[i],es=son&&son.id===id&&son.dosya===n.dosya&&son.baslik===n.baslik&&son.donem===n.donem;if(!es)son={id,donem:n.donem,baslik:n.baslik,dosya:n.dosya};yaz('son',son)};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button,a');if(!b)return;const x=b.dataset;
+  if(x.git)git({s:x.git});
+  else if(x.ders)git({s:'ders',id:x.ders,donem:x.donem||ay.donem});
+  else if('gece' in x){oz.tema=koyu()?'acik':'koyu';kay()}
+  else if(x.sec==='yer'){yer.donem=x.deg;ciz()}
+  else if(x.sec==='donem'){ay.donem=x.deg;kay()}
+  else if(x.sec){oz[x.sec]=x.deg;kay()}
+  else if(x.an==='devam'){ay.devam=!ay.devam;kay()}
+  else if(x.an==='hareket'){oz.hareket=oz.hareket==='var'?'yok':'var';kay()}
+  else if('ozsifir' in x){oz={...VARS};kay();haber('Görünüm varsayılana döndü')}
+  else if('sil' in x){if(b.classList.contains('em')){son=null;yaz('son',null);ciz();haber('Kaldığın yer silindi')}else{b.classList.add('em');b.textContent='Evet, sil'}}
+  else if('tam' in x){(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>haber('Tam ekran burada açılamadı'))}
+  else if('not' in x){if(window.ORNEK){e.preventDefault();haber('Örnek not. Gerçek notlar eklenince açılacak')}notAc(yer.id,+x.not)}
+  else if('devam' in x){if(window.ORNEK)haber('Örnek not. Gerçek notlar eklenince açılacak');else open(son.dosya,'_blank','noopener')}
+});
+function kay(){const o=document.activeElement,k=o&&o.dataset?[o.dataset.sec,o.dataset.deg,o.dataset.an]:[];yaz('ozel',oz);yaz('ayar',ay);uygula();ciz();
+  const y=k[0]?`[data-sec="${k[0]}"][data-deg="${k[1]}"]`:k[2]?`[data-an="${k[2]}"]`:'';if(y)document.querySelector(y)?.focus({preventScroll:true})}
+document.addEventListener('fullscreenchange',()=>{if(yer.s==='ayarlar')ciz()});
+$('ana').addEventListener('input',e=>{const q=e.target.value.trim().toLocaleLowerCase('tr');let k=0;document.querySelectorAll('.iz .dr').forEach(b=>{const u=b.dataset.ad.includes(q);b.hidden=!u;k+=u});document.querySelector('.yok').hidden=k>0});
+const adres=()=>{const h=location.hash.slice(1);yer=bul(h)?{s:'ders',id:h,donem:ay.donem}:S[h]&&h!=='ders'?{s:h}:{s:'dersler'}};
+addEventListener('popstate',e=>{if(e.state&&e.state.s)yer=e.state;else adres();ciz();scrollTo(0,0)});
+uygula();adres();ciz();
 </script>
 </body>
 </html>
