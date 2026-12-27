@@ -102,6 +102,11 @@ b,h1,h2{font-weight:700}
 @media(max-width:639px){.dr{padding:16px 13px 13px}.ch button{flex:1;padding:0 6px}.dr:nth-child(5) .ch button{flex:0 1 50%}}
 @media(min-width:640px){.iz{gap:16px}.dr{padding:22px}.dr>svg{width:50px}.dr .ac{font-size:1.18rem}.im2{right:16px;top:18px}}
 [data-tema=acik]:not([data-kutu=dolu]) .dr{--b:var(--pb);--ic:var(--pk)}[data-tema=acik]:not([data-kutu=dolu]) .dr:hover{background:color-mix(in srgb,var(--r) 10%,var(--pb))}
+/* ders kapağı */
+.kapak{position:relative;overflow:hidden;display:block;height:264px;min-height:0;padding:20px}
+.kapak img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right bottom}
+.kapak b{position:relative;display:block;font-size:1.5rem;font-weight:700;letter-spacing:-.025em}
+@media(min-width:640px){.kapak{height:246px;padding:24px 28px}.kapak b{font-size:1.95rem;max-width:56%}}
 /* liste görünümü */
 .iz.liste{grid-template-columns:1fr;gap:10px}.liste .dr:nth-child(n){grid-column:1;min-height:0;display:grid;grid-template-columns:auto 1fr 44px;align-items:center;gap:12px 16px;padding:14px}
 .liste .dr>svg{margin:0;width:42px}.liste .dr .ac{margin:0}.liste .im2{position:relative;right:auto;top:auto;grid-column:3;grid-row:1}.liste .ch{grid-column:1/-1}
@@ -174,7 +179,7 @@ ${pano(son&&ay.devam&&bul(son.id)?son:null)}
 <div class="dbas"><h2>${sadeceFav?'Kaydettiklerin':'Dersler'}</h2><span>${l.length}</span><button class="kc fv" data-sfav aria-pressed="${sadeceFav}" aria-label="Sadece kaydettiklerim">${ic(YER)}</button><button class="kc" data-gor="kutu" aria-pressed="${goster==='kutu'}" aria-label="Kutu görünümü">${ic('M4.500 4.500h5.500v5.500H4.500ZM14 4.500h5.500v5.500H14ZM4.500 14h5.500v5.500H4.500ZM14 14h5.500v5.500H14Z')}</button><button class="kc" data-gor="liste" aria-pressed="${goster==='liste'}" aria-label="Liste görünümü">${ic('M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01')}</button></div>
 <div class="iz ${goster}">${l.map(kutu).join('')}</div><p class="yok" ${l.length?'hidden':''}>${l.length?'Bu isimde ders yok.':'Henüz ders kaydetmedin. Dersin sağ üstündeki işarete basınca burada görünür.'}</p>
 <p class="im">Hazırlayanlar: Numan İsem ve Abdullah Muhammet Damar</p>`},
-ders:()=>{const d=bul(yer.id),l=d.notlar.filter(n=>n.donem===yer.donem);return `<div class="bs"><button class="yv" data-git="dersler" aria-label="Derslere dön">${ic(P.geri)}</button></div><div class="kapak" style="${st(d)}">${g(d.id)}<b>${ad(d)}</b></div><div style="margin-top:14px">${sg('yer',[['Vize','Vize'],['Final','Final']],yer.donem)}</div>
+ders:()=>{const d=bul(yer.id),l=d.notlar.filter(n=>n.donem===yer.donem);return `<div class="bs"><button class="yv" data-git="dersler" aria-label="Derslere dön">${ic(P.geri)}</button></div><div class="kapak" style="${st(d)}"><img src="kapaklar/${d.id}.svg" width="720" height="260" alt=""><b>${ad(d)}</b></div><div style="margin-top:14px">${sg('yer',[['Vize','Vize'],['Final','Final']],yer.donem)}</div>
 ${l.map(n=>`<a class="not" href="${esc(n.dosya)}" target="_blank" rel="noopener" data-not="${d.notlar.indexOf(n)}"><span><b>${esc(n.baslik)}</b>${n.sayfa?`<small>${n.sayfa} sayfa</small>`:''}</span>${ic(P.ok)}</a>`).join('')||`<p class="yok">${yer.donem} notları yakında burada olacak.</p>`}`},
 ozel:()=>`<div class="bs"><h1>Özelleştir</h1><button class="dg" data-ozsifir>Varsayılana dön</button></div>
 <div class="on" inert aria-hidden="true">${pano(son||{id:'istatistik',donem:'Vize',baslik:'Ders Notu',sayfa:24,toplam:72})}<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">${D.slice(0,2).map(kutu).join('')}</div></div>
