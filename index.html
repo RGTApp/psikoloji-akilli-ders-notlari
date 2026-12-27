@@ -86,7 +86,7 @@ h2{font-size:1.2rem;letter-spacing:-.01em;margin:28px 0 12px}
 @media(hover:hover) and (pointer:fine){.okc.yana~.yon{display:grid}.okc.yana~.yon:disabled{display:none}}
 @media(max-width:820px){.arc{position:fixed;left:0;right:0;bottom:0;z-index:4;background:var(--z);border-top:1px solid var(--c);margin:0;padding:7px 12px calc(7px + env(safe-area-inset-bottom));gap:12px}.arc .yk{flex:1;min-width:0}.arc input{flex:1;min-width:0;width:0}.kap[data-s=oku] main{padding-bottom:calc(61px + env(safe-area-inset-bottom))}.arc .yk>.i{display:none}}
 @media(max-width:460px){.ok{gap:6px;padding-inline:10px}.ok .yv{width:42px;height:42px}.ok .ad b{font-size:.95rem;letter-spacing:-.02em}.ok .ad small{font-size:.84rem}.ok .sf{gap:4px;font-size:.95rem}.ok .sf input{width:44px}}
-.kap[data-s=akilli]{max-width:none;padding:0;height:100dvh;min-height:0;overflow:hidden}.kap[data-s=akilli]~.sk{display:none}.akf{position:relative;height:100dvh;background:#E2EAF4}.akf iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0}.akf.acik iframe{opacity:1}.akf .okd{color:#3c4456;min-height:100dvh}
+.kap:is([data-s=akilli],[data-s=sorular]){max-width:none;padding:0;height:100dvh;min-height:0;overflow:hidden}.kap:is([data-s=akilli],[data-s=sorular])~.sk{display:none}.akf{position:relative;height:100dvh;background:#E2EAF4}.akf iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0}.akf.acik iframe{opacity:1}.akf.ko{background:var(--z)}.akf .okd{color:#3c4456;min-height:100dvh}
 /* tam ekran okuma: çubuklar üstte durur, kendiliğinden kaybolur */
 .kap[data-tam] main{padding-bottom:0!important}.kap[data-tam] .ok{position:fixed;top:0;left:0;right:0;z-index:4;padding-top:max(8px,env(safe-area-inset-top))}
 .kap[data-tam] :is(.ok,.arc,.yon){transition:opacity .2s}.kap[data-tam].gizli .ok,.kap[data-tam].gizli .yon{opacity:0;pointer-events:none}.kap[data-tam].gizli .ok *{pointer-events:none}
@@ -174,7 +174,7 @@ b,h1,h2{font-weight:700}
 <div class="kap" id="kap"><main id="ana"></main></div>
 <nav class="sk" aria-label="Sayfalar"><div id="sk"></div></nav>
 <div id="ht" role="status" hidden></div>
-<script src="notlar.js?v=2"></script>
+<script src="notlar.js?v=3"></script>
 <script>
 const $=i=>document.getElementById(i), D=window.DERSLER, bul=id=>D.find(d=>d.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -201,7 +201,7 @@ ders:'M12 6.500C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.5 8.500 2 2-1.500 
 ozel:'M12 3.500C9 7.500 6 10.500 6 14.500a6 6 0 0 0 12 0C18 10.500 15 7.500 12 3.500ZM12 17.500a3 3 0 0 0 3-3',
 ayar:'M4 7h9M18.500 7H20M4 17h1.500M11 17h9M15.700 4.300a2.700 2.700 0 1 0 0 5.400 2.700 2.700 0 0 0 0-5.400ZM8.300 14.300a2.700 2.700 0 1 0 0 5.400 2.700 2.700 0 0 0 0-5.400Z'};
 P.tam='M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5';P.tamc='M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5';P.asagi='M12 4v16M7.500 8.500 12 4l4.500 4.500M7.500 15.500 12 20l4.500-4.500';P.yana='M4 12h16M8.500 7.500 4 12l4.500 4.500M15.500 7.500 20 12l-4.500 4.500';P.buyut='M10.500 4a6.500 6.500 0 1 0 0 13 6.500 6.500 0 0 0 0-13ZM15.300 15.300 20.500 20.500M7.700 10.500h5.600M10.500 7.700v5.600';
-P.indir='M12 4v11M7 10.500l5 5 5-5M5 20h14';P.akilli='M12 3.500l1.900 5.100 5.100 1.900-5.100 1.900L12 17.500l-1.900-5.100L5 10.500l5.100-1.900ZM18.500 15.500v5M16 18h5M5.500 3v3.500M3.750 4.750h3.500';P.dosya='M6 3.500h8l4.500 4.500v12.500H6ZM14 3.500V8h4.500M9 12.500h6M9 16h6';
+P.indir='M12 4v11M7 10.500l5 5 5-5M5 20h14';P.soru='M4 5.500l1.500 1.500L8 4.500M4 12l1.500 1.500L8 11M4 18.500 5.500 20 8 17.500M11.500 6H20M11.500 12.500H20M11.500 19H20';P.akilli='M12 3.500l1.900 5.100 5.100 1.900-5.100 1.900L12 17.500l-1.900-5.100L5 10.500l5.100-1.900ZM18.500 15.500v5M16 18h5M5.500 3v3.500M3.750 4.750h3.500';P.dosya='M6 3.500h8l4.500 4.500v12.500H6ZM14 3.500V8h4.500M9 12.500h6M9 16h6';
 const indAd=(d,n)=>`${d.ad} - ${n.donem} ${n.baslik}.pdf`.replace(/:/g,'');
 let sahte=false;const tamda=()=>!!document.fullscreenElement||sahte&&yer.s==='oku';
 const tamB=z=>document.fullscreenEnabled||z?`<button class="yv" data-tam="1" aria-label="${tamda()?'Tam ekrandan çık':'Tam ekran'}" title="${tamda()?'Tam ekrandan çık':'Tam ekran'}">${ic(tamda()?P.tamc:P.tam)}</button>`:'';
@@ -231,9 +231,10 @@ ${pano(son&&ay.devam&&bul(son.id)?son:null)}
 <div class="iz ${goster}">${l.map(kutu).join('')}</div><p class="yok" ${l.length?'hidden':''}>${l.length?'Bu isimde ders yok.':'Henüz ders kaydetmedin. Dersin sağ üstündeki işarete basınca burada görünür.'}</p>
 <p class="im">Hazırlayanlar: Numan İsem ve Abdullah Muhammet Damar</p>`},
 oku:()=>{const d=bul(yer.id),n=notBul(yer.id,yer.dosya);return `<div class="ok"><button class="yv" data-cik aria-label="Derse dön">${ic(P.geri)}</button><div class="ad"><b>${ad(d)}</b><small>${esc(n.donem+', '+n.baslik.toLocaleLowerCase('tr'))}</small></div><div class="arc"><div class="md" role="group" aria-label="Sayfa düzeni">${[['asagi','Aşağı kaydır'],['yana','Sayfa sayfa']].map(([m,y])=>`<button data-omod="${m}" aria-pressed="${oz.omod===m}" aria-label="${y}" title="${y}">${ic(P[m])}<span>${y}</span></button>`).join('')}</div><div class="yk">${ic(P.buyut)}<input id="yks" type="range" min="0" max="100" step="1" value="33" aria-label="Yakınlaştırma"><button data-yuz aria-label="Yakınlaştırmayı sıfırla" title="Sıfırla">%100</button></div></div><label class="sf"><input id="sno" type="number" inputmode="numeric" min="1" value="${yerler[n.dosya]||1}" aria-label="Sayfa numarası"><span id="stop">/ ${n.sayfa||''}</span></label><a class="yv" href="${esc(n.dosya)}" download="${esc(indAd(d,n))}" aria-label="PDF’i indir" title="PDF’i indir">${ic(P.indir)}</a>${tamB(1)}</div><div class="okc" id="okc" tabindex="0"><div class="okd" role="status">Not açılıyor<span class="cu" style="--o:0%"><i></i></span></div></div><button class="yon" data-cevir="-1" aria-label="Önceki sayfa">${ic(P.geri)}</button><button class="yon" data-cevir="1" aria-label="Sonraki sayfa">${ic(P.ok)}</button>`},
+sorular:()=>`<div class="akf ko"><iframe id="akf" title="${ad(bul(yer.id))} soruları" allow="fullscreen" allowfullscreen></iframe></div>`,
 akilli:()=>`<div class="akf"><div class="okd" role="status">Akıllı not açılıyor</div><iframe id="akf" title="${ad(bul(yer.id))} akıllı notu" allow="fullscreen" allowfullscreen></iframe></div>`,
 ders:()=>{const d=bul(yer.id),l=d.notlar.filter(n=>n.donem===yer.donem);return `<div class="bs"><button class="yv" data-git="dersler" aria-label="Derslere dön">${ic(P.geri)}</button><span style="flex:1"></span>${tamB()}</div><div class="kapak" style="${st(d)}"><img src="kapaklar/${d.id}.svg?v=3" width="1065" height="510" alt="">${g(d.id)}<b>${ad(d)}</b></div><div style="margin-top:14px">${sg('yer',[['Vize','Vize'],['Final','Final']],yer.donem)}</div>
-${l.map(n=>`<div class="not"><button class="na" data-not="${d.notlar.indexOf(n)}">${ic(n.tur==='akilli'?P.akilli:P.dosya)}<span><b>${esc(n.baslik)}</b><small>${[n.kapsam,n.sayfa&&n.sayfa+' sayfa'].filter(Boolean).map(esc).join(', ')}</small>${yerler[n.dosya]>1?`<small>${yerler[n.dosya]}. sayfada kaldın</small>`:''}</span>${ic(P.ok)}</button>${n.tur==='akilli'?'':`<a class="in" href="${esc(n.dosya)}" download="${esc(indAd(d,n))}" aria-label="${esc(n.baslik)} PDF’ini indir">${ic(P.indir)}İndir</a>`}</div>`).join('')||`<p class="yok">${yer.donem} notları yakında burada olacak.</p>`}`},
+${l.map(n=>`<div class="not"><button class="na" data-not="${d.notlar.indexOf(n)}">${ic(n.tur==='akilli'?P.akilli:P.dosya)}<span><b>${esc(n.baslik)}</b><small>${[n.kapsam,n.sayfa&&n.sayfa+' sayfa'].filter(Boolean).map(esc).join(', ')}</small>${yerler[n.dosya]>1?`<small>${yerler[n.dosya]}. sayfada kaldın</small>`:''}</span>${ic(P.ok)}</button>${n.tur==='akilli'?'':`<a class="in" href="${esc(n.dosya)}" download="${esc(indAd(d,n))}" aria-label="${esc(n.baslik)} PDF’ini indir">${ic(P.indir)}İndir</a>`}</div>`).join('')+(k=>k?`<div class="not"><button class="na" data-sorular>${ic(P.soru)}<span><b>Sorular</b><small>${k.test} test, ${k.soru} soru</small>${k.biten?`<small>${k.biten} test bitti</small>`:''}</span>${ic(P.ok)}</button></div>`:'')(testSay(d,yer.donem))||`<p class="yok">${yer.donem} notları yakında burada olacak.</p>`}`},
 ozel:()=>`<div class="bs"><h1>Özelleştir</h1><button class="dg" data-ozsifir>Varsayılana dön</button></div>
 <div class="on" inert aria-hidden="true">${pano(son||{id:'istatistik',donem:'Vize',baslik:'Ders Notu',sayfa:24,toplam:72})}<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">${D.slice(0,2).map(kutu).join('')}</div></div>
 <div class="gr"><b>Tema</b>${sg('tema',[['acik','Açık'],['koyu','Koyu'],['cihaz','Cihazla aynı']],oz.tema)}</div>
@@ -276,7 +277,14 @@ async function tamDegis(){
   else{try{await document.documentElement.requestFullscreen({navigationUI:'hide'})}catch(e){if(yer.s==='oku')sahte=true;else haber('Tam ekran burada açılamadı')}}
   tamUy();
 }
-const cik=()=>{const n=notBul(yer.id,yer.dosya);if(yer.ic)history.back();else git({s:'ders',id:yer.id,donem:n.donem})};
+const cik=()=>{if(yer.ic)history.back();else git({s:'ders',id:yer.id,donem:yer.donem||notBul(yer.id,yer.dosya).donem})};
+// soru bölümü sorular.html içinde çalışır
+const testSay=(d,x)=>{const k=d.sorular?.[x];if(!k)return null;const v=Object.entries(oku('testler',{})).filter(([i,t])=>i.startsWith(d.id+'-'+x.toLowerCase()+'-')&&t.son).length;return{test:k[0],soru:k[1],biten:v}};
+function sorularAc(){
+  const id=yer.id,f=$('akf'),no=oturum;
+  window.SORULAR={ad:bul(id).ad,koyu:koyu(),cik,tam:tamDegis,tamda,tamVar:document.fullscreenEnabled,hazir:()=>{if(!f.parentNode.classList.contains('acik')){f.parentNode.classList.add('acik');f.contentWindow.focus()}},donem:x=>{if(no!==oturum||x===yer.donem)return;yer={...yer,donem:x};try{history.replaceState(yer,'',hash())}catch(e){}}};
+  f.src='sorular.html#'+id+'-'+yer.donem.toLowerCase();
+}
 // akıllı not kendi sayfasında çalışır, buradan yalnızca geri dönüş, tam ekran ve kaldığın yer alınır
 function akilliAc(){
   const n=notBul(yer.id,yer.dosya),id=yer.id,f=$('akf'),no=oturum,d=bul(id);
@@ -288,15 +296,16 @@ function akilliAc(){
 }
 function ciz(){
   if((yer.s==='oku'||yer.s==='akilli')&&!notBul(yer.id,yer.dosya))yer={s:'dersler'};
+  if(yer.s==='sorular'&&!bul(yer.id)?.sorular)yer={s:'dersler'};
   if(yer.s==='oku'&&$('okc')?.dataset.f===yer.dosya)return;
   oturum++;okur?.kapat();okur=null;if(yer.s!=='oku')sahte=false;
   if(!S[yer.s]||(yer.s==='ders'&&!bul(yer.id)))yer={s:'dersler'};
   $('kap').dataset.s=yer.s;$('ana').innerHTML=S[yer.s]();
   tamUy();$('sk').innerHTML=[['dersler','Dersler','ders'],['ozel','Özelleştir','ozel'],['ayarlar','Ayarlar','ayar']].map(([s,a,i])=>`<button data-git="${s}" ${yer.s===s||(s==='dersler'&&yer.s==='ders')?'aria-current="page"':''}>${ic(P[i])}${a}</button>`).join('');
-  if(yer.s==='oku'){$('okc').dataset.f=yer.dosya;okuyucuAc()}else if(yer.s==='akilli')akilliAc();
-  document.title=({ozel:'Özelleştir | ',ayarlar:'Ayarlar | ',ders:yer.id?bul(yer.id).ad+' | ':'',oku:yer.id?bul(yer.id).ad+' '+(notBul(yer.id,yer.dosya)?.donem||'')+' | ':'',akilli:yer.id?bul(yer.id).ad+' Akıllı Not | ':''}[yer.s]||'')+'Psikoloji Akıllı Ders Notları';
+  if(yer.s==='oku'){$('okc').dataset.f=yer.dosya;okuyucuAc()}else if(yer.s==='akilli')akilliAc();else if(yer.s==='sorular')sorularAc();
+  document.title=({ozel:'Özelleştir | ',ayarlar:'Ayarlar | ',ders:yer.id?bul(yer.id).ad+' | ':'',oku:yer.id?bul(yer.id).ad+' '+(notBul(yer.id,yer.dosya)?.donem||'')+' | ':'',akilli:yer.id?bul(yer.id).ad+' Akıllı Not | ':'',sorular:yer.id?bul(yer.id).ad+' Sorular | ':''}[yer.s]||'')+'Psikoloji Akıllı Ders Notları';
 }
-const hash=()=>yer.s==='dersler'?location.pathname+location.search:'#'+(yer.s==='ders'?yer.id:yer.s==='oku'||yer.s==='akilli'?kisa({dosya:yer.dosya}):yer.s);
+const hash=()=>yer.s==='dersler'?location.pathname+location.search:'#'+(yer.s==='ders'?yer.id:yer.s==='oku'||yer.s==='akilli'?kisa({dosya:yer.dosya}):yer.s==='sorular'?'sorular-'+yer.id+'-'+yer.donem.toLowerCase():yer.s);
 function git(y){yer=y;try{history.pushState(y,'',hash())}catch(e){}ciz();scrollTo(0,0)}
 const notAc=(id,dosya)=>git({s:notBul(id,dosya).tur==='akilli'?'akilli':'oku',id,dosya,ic:1});
 document.addEventListener('click',e=>{
@@ -316,6 +325,7 @@ document.addEventListener('click',e=>{
   else if('sil' in x){if(b.classList.contains('em')){son=null;yerler={};yaz('son',null);yaz('yerler',yerler);ciz();haber('Kaldığın yer silindi')}else{b.classList.add('em');b.textContent='Evet, sil'}}
   else if('tam' in x)tamDegis();
   else if('not' in x)notAc(yer.id,bul(yer.id).notlar[+x.not].dosya);
+  else if('sorular' in x)git({s:'sorular',id:yer.id,donem:yer.donem,ic:1});
   else if('devam' in x)notAc(son.id,son.dosya);
   else if('cik' in x)cik();
   else if('yuz' in x)okur?.olcekle(1);
@@ -333,7 +343,7 @@ document.addEventListener('keydown',e=>{if(yer.s!=='oku'||!okur||e.ctrlKey||e.me
   else if(t==='+'||t==='=')okur.olcekle(okur.z()*1.15);else if(t==='-')okur.olcekle(okur.z()/1.15);
   else if(t==='f'||t==='F')tamDegis();else if(t==='Escape'&&sahte){sahte=false;tamUy()}else return;e.preventDefault()});
 $('ana').addEventListener('input',e=>{if(e.target.id==='yks'){okur?.olcekle(.5*Math.pow(8,e.target.value/100));return}if(e.target.type!=='search')return;const q=e.target.value.trim().toLocaleLowerCase('tr');let k=0;document.querySelectorAll('.iz .dr').forEach(b=>{const u=b.dataset.ad.includes(q);b.hidden=!u;k+=u});document.querySelector('.yok').hidden=k>0});
-const adres=()=>{const h=location.hash.slice(1),nd=D.find(d=>d.notlar.some(n=>kisa(n)===h));yer=nd?(n=>({s:n.tur==='akilli'?'akilli':'oku',id:nd.id,dosya:n.dosya}))(nd.notlar.find(n=>kisa(n)===h)):bul(h)?{s:'ders',id:h,donem:ay.donem}:S[h]&&!['ders','oku','akilli'].includes(h)?{s:h}:{s:'dersler'}};
+const adres=()=>{const h=location.hash.slice(1),so=h.match(/^sorular-(\w+)-(vize|final)$/),nd=D.find(d=>d.notlar.some(n=>kisa(n)===h));yer=so&&bul(so[1])?{s:'sorular',id:so[1],donem:so[2]==='vize'?'Vize':'Final'}:nd?(n=>({s:n.tur==='akilli'?'akilli':'oku',id:nd.id,dosya:n.dosya}))(nd.notlar.find(n=>kisa(n)===h)):bul(h)?{s:'ders',id:h,donem:ay.donem}:S[h]&&!['ders','oku','akilli','sorular'].includes(h)?{s:h}:{s:'dersler'}};
 addEventListener('popstate',e=>{if(e.state&&e.state.s)yer=e.state;else adres();ciz();if(yer.s!=='oku')scrollTo(0,0)});
 $('ana').addEventListener('change',e=>{if(e.target.id==='sno'){const v=parseInt(e.target.value);if(v>0)okur?.git(v);e.target.blur()}});
 $('ana').addEventListener('keydown',e=>{if(e.target.id==='sno'&&e.key==='Enter')e.target.blur()});

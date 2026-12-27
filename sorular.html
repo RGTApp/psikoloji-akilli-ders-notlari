@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="tr" data-t="acik"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Sorular</title><style>
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1EFF,U+20A0-20C0}
+:root{--d:#1f8a52;--db:#def4e6;--dt:#0d5530;--y:#cf3542;--yb:#fde4e2;--yt:#8f1d29;--ic:#fff;--ar:none;--cr:0 0;color-scheme:light}
+[data-t=acik]{--z:#fff;--k:#f0f2f6;--t:#14171f;--s:#565e6d;--c:#dde2ea;--a:#ffd35c;--at:#14171f}
+[data-t=kagit]{--z:#f6ecd8;--k:#fff9ec;--t:#3a2a1a;--s:#74614a;--c:#e2d2b4;--a:#b5562c;--at:#fff}
+[data-t=defter]{--z:#fdfdfa;--k:#fff;--t:#1c2f6b;--s:#55639a;--c:#cfd9ef;--a:#1f46b5;--at:#fff;--ar:linear-gradient(#d5e2f5 1px,transparent 1px),linear-gradient(90deg,#d5e2f5 1px,transparent 1px);--cr:24px 24px}
+[data-t=lavanta]{--z:#efe9fc;--k:#fff;--t:#2a1c4d;--s:#665591;--c:#d8cbf5;--a:#6d44cf;--at:#fff}
+[data-t=seker]{--z:#ffe6ee;--k:#fff;--t:#4a1230;--s:#8b4a69;--c:#fbc7d8;--a:#d32d6e;--at:#fff;--yb:#fbc3c5}
+[data-t=nane]{--z:#dcf1ee;--k:#fff;--t:#0f3a3d;--s:#44696b;--c:#b8dedb;--a:#0f7c80;--at:#fff;--db:#bdebcb}
+:root:is([data-t=koyu],[data-t=siyah],[data-t=tahta],[data-t=okyanus],[data-t=gunbatimi],[data-t=mor]){color-scheme:dark;--d:#4cc588;--db:#12402c;--dt:#c9f7dc;--y:#ff7f88;--yb:#54202a;--yt:#ffdada;--ic:#101318}
+[data-t=koyu]{--z:#101318;--k:#1c212a;--t:#eef1f6;--s:#a4adbc;--c:#343d4a;--a:#ffd35c;--at:#14171f}
+[data-t=siyah]{--z:#000;--k:#141414;--t:#f2f2f2;--s:#a3a3a3;--c:#303030;--a:#f2f2f2;--at:#000}
+[data-t=tahta]{--z:#1f4037;--k:#29503f;--k:#2a4f45;--t:#f6f4e6;--s:#bcd0c4;--c:#4a7265;--a:#f7e07a;--at:#22352c;--ar:radial-gradient(120% 60% at 20% 10%,#ffffff12,transparent),radial-gradient(90% 60% at 90% 80%,#ffffff0f,transparent);--cr:auto}
+[data-t=okyanus]{--z:#0b2340;--k:#143458;--t:#eaf4ff;--s:#a5c1e0;--c:#2a5281;--a:#5cc8ff;--at:#06203a}
+[data-t=gunbatimi]{--z:#3c1a33;--k:#552846;--t:#ffeee4;--s:#e0b3b9;--c:#7a4260;--a:#ff9d5c;--at:#3a1320;--ar:linear-gradient(#5c2347,#3c1a33 45%,#2a1430);--cr:auto}
+[data-t=mor]{--z:#1a1330;--k:#2a2049;--t:#f1ecff;--s:#b8abdb;--c:#46387a;--a:#b79bff;--at:#1a1330}
+:root[data-t=tahta]{--db:#12573a;--yb:#6b2b33}
+*{box-sizing:border-box;margin:0}html{font-size:16px;background:var(--z)}html[data-b=k]{font-size:14.500px}html[data-b=b]{font-size:18.500px}
+body{background:var(--ar) fixed;background-size:var(--cr);color:var(--t);font:400 1.06rem/1.45 "DM Sans",system-ui,sans-serif;min-height:100dvh;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;text-align:left;cursor:pointer}:focus-visible{outline:3px solid var(--t);outline-offset:2px}h1:focus{outline:0}[hidden]{display:none!important}b,h1,h2{font-weight:700}
+#e{max-width:760px;margin:auto;min-height:100dvh;padding:16px 20px 40px;display:flex;flex-direction:column}
+.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.300;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}
+.yv{width:46px;height:46px;border-radius:50%;background:var(--k);display:grid;place-items:center;flex:none}.yv:hover,.bt.iki:hover{box-shadow:inset 0 0 0 2px var(--c)}
+.ub{display:flex;align-items:center;gap:12px}.ub>span:first-of-type{flex:1;min-width:0;line-height:1.200}.ub>span:first-of-type :is(b,small){display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:480px){.ub{gap:8px}.ub .yv{width:42px;height:42px}.ub b{font-size:1rem}}.ub b{display:block;font-size:1.080rem}.ub small{color:var(--s);font-size:.930rem}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:0 24px;border-radius:18px;font-weight:700;background:var(--a);color:var(--at);text-align:center}.bt:hover:not([disabled]){filter:brightness(1.060)}.bt.iki{background:var(--k);color:var(--t)}.bt[disabled]{opacity:.5;cursor:default}
+.sg{display:flex;background:var(--k);border-radius:16px;padding:5px;gap:4px}.sg button{flex:1;min-height:44px;padding:4px 8px;border-radius:12px;text-align:center;font-weight:600;color:var(--s);line-height:1.150}.sg [aria-pressed=true]{background:var(--t);color:var(--z)}
+/* test listesi */
+.oz{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 0}.oz div{background:var(--k);border-radius:18px;padding:14px 8px;text-align:center;line-height:1.200;font-size:.960rem}.oz b{display:block;font-size:1.750rem;letter-spacing:-.02em}.oz .d{background:var(--db);color:var(--dt)}.oz .y{background:var(--yb);color:var(--yt)}
+.kn{margin-top:30px}.kn h2{font-size:1.220rem;letter-spacing:-.01em;line-height:1.250;margin-bottom:11px}
+.ts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.ts button{background:var(--k);border-radius:20px;padding:14px;min-height:122px;display:flex;flex-direction:column;line-height:1.200;box-shadow:inset 0 0 0 1px transparent}.ts button:hover{box-shadow:inset 0 0 0 2px var(--c)}.ts b{font-size:1.060rem;display:flex;align-items:center;gap:8px}.ts .nk{display:flex;align-items:flex-end;gap:2.500px}.ts .nk i{width:4px;border-radius:2px;background:currentColor;opacity:.22}.ts .nk i:nth-child(1){height:6px}.ts .nk i:nth-child(2){height:10px}.ts .nk i:nth-child(3){height:14px}.ts .nk .o{opacity:1}
+.ts small{color:var(--s);font-size:.930rem;margin-top:3px}.ts .pu{margin-top:auto;font-weight:700;font-size:1.250rem;padding-top:10px}.ts .pu span{font-weight:500;font-size:.950rem;color:var(--s)}.ts .bas{margin-top:auto;padding-top:10px;font-weight:600;font-size:.980rem}
+.ck{display:flex;height:7px;border-radius:4px;overflow:hidden;background:var(--c);margin-top:7px;gap:2px}.ck i{background:var(--d)}.ck i+i{background:var(--y)}
+@media(max-width:480px){.ts{gap:8px}.ts button{padding:12px 11px}}
+/* çözme */
+.sc{display:flex;gap:6px;flex:none;font-weight:700}.sc span{display:flex;align-items:center;gap:4px;height:36px;padding:0 10px 0 7px;border-radius:12px}.sc .i{width:17px;height:17px;stroke-width:3.200}.sc .d{background:var(--db);color:var(--dt)}.sc .y{background:var(--yb);color:var(--yt)}
+.no{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:16px -20px 20px;padding:4px 20px}.no button{flex:0 0 42px;height:42px;border-radius:13px;background:var(--k);color:var(--s);text-align:center;font-weight:700}.no .d{background:var(--d);color:var(--ic)}.no .y{background:var(--y);color:var(--ic)}.no [aria-current]{box-shadow:0 0 0 2.500px var(--z),0 0 0 5px var(--t);color:var(--t)}.no .d[aria-current],.no .y[aria-current]{color:var(--ic)}
+.sn{color:var(--s);font-weight:600;margin-bottom:6px}.so{font-size:1.360rem;line-height:1.320;letter-spacing:-.012em;font-weight:600;text-wrap:pretty}
+.so ol{list-style:none;padding:0;margin:14px 0;counter-reset:r;font-size:1.120rem;font-weight:500;display:grid;gap:8px}.so li{counter-increment:r;display:grid;grid-template-columns:34px 1fr}.so li:before{content:counter(r,upper-roman) ".";font-weight:700}.so table{border-collapse:collapse;width:100%;margin:14px 0;font-size:1.050rem;font-weight:500}.so :is(td,th){border:1px solid var(--c);padding:8px 10px;text-align:left}
+.kn h2 small{display:block;color:var(--s);font-weight:500;font-size:.930rem;letter-spacing:0;margin-bottom:2px}.bk{padding:60px 0;text-align:center;color:var(--s)}.bk .bt{margin-top:16px}
+.sl{display:grid;gap:10px;margin-top:20px}
+.sk{display:grid;grid-template-columns:36px 1fr auto;gap:4px 14px;align-items:center;width:100%;background:var(--k);border-radius:18px;padding:12px 16px 12px 12px;min-height:62px;line-height:1.300}.sk>i{width:36px;height:36px;border-radius:12px;background:var(--z);display:grid;place-items:center;font-style:normal;font-weight:700}.sk>b{font-weight:500}.sk:not([disabled]):hover{box-shadow:inset 0 0 0 2px var(--a)}.sk[disabled]{cursor:default}
+.sk>p{grid-column:2/4;font-size:.970rem;color:var(--s);line-height:1.420;padding-bottom:3px}.sk.d{background:var(--db);color:var(--dt)}.sk.y{background:var(--yb);color:var(--yt)}.sk.d>b,.sk.y>b{font-weight:700}.sk.d>p,.sk.y>p{color:inherit}.sk.d>i{background:var(--d);color:var(--ic)}.sk.y>i{background:var(--y);color:var(--ic)}
+[data-t=defter] :is(.sk,.ts button,.no button,.yv,.sg,.bt.iki,.oz div):not(.d):not(.y){box-shadow:inset 0 0 0 1.500px var(--c)}
+[data-t=defter] .no [aria-current]{box-shadow:0 0 0 2.500px var(--z),0 0 0 5px var(--t)}
+.ak{background:var(--k);border-radius:20px;padding:18px;margin-top:14px}.ak h2{font-size:1.080rem;margin-bottom:6px}.ak dl{margin-top:12px;border-top:1px solid var(--c)}.ak dt{font-weight:600;margin-top:11px}.ak dd{margin:0;color:var(--s);font-size:.980rem}
+.al{position:sticky;bottom:0;padding:22px 0 12px;margin-top:auto;display:flex;gap:10px}.al .bt{box-shadow:0 6px 24px #00000038}.al .bt:last-child{flex:1}
+@media(max-height:780px) and (min-width:600px){#e{padding-top:12px}.no{margin:10px -20px 12px}.so{font-size:1.200rem}.sl{gap:7px;margin-top:13px}.sk{min-height:48px;padding:7px 14px 7px 8px;gap:1px 12px}.sk>i{width:32px;height:32px;border-radius:10px}.sk>p{font-size:.930rem;line-height:1.350;padding-bottom:0}.al{padding:12px 0 10px}.bt{min-height:46px;border-radius:15px}}
+/* sonuç */
+.so2{margin:auto;text-align:center;padding:26px 0;width:100%;max-width:430px}.hl{width:190px;height:190px;border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;background:conic-gradient(var(--d) var(--p),var(--y) 0);position:relative}.hl:before{content:"";position:absolute;inset:16px;border-radius:50%;background:var(--z)}.hl span{position:relative;font-weight:700;font-size:2.800rem;letter-spacing:-.04em;line-height:1}.hl small{display:block;font-size:1rem;font-weight:500;letter-spacing:0;color:var(--s);margin-top:6px}.so2 h1{font-size:1.650rem;letter-spacing:-.02em;line-height:1.200}.so2 p{color:var(--s);margin:8px 0 20px}.so2 .bt{width:100%;margin-top:10px}
+/* görünüm */
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:620px;max-height:88dvh;border-radius:28px 28px 0 0;background:var(--z);color:var(--t);overscroll-behavior:contain}dialog::backdrop{background:#00000080}@media(min-width:680px){dialog{margin:auto;border-radius:28px}}
+.dg{padding:20px}.dg header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.dg h2{font-size:1.350rem}.dg h3{font-size:1rem;font-weight:600;margin:20px 0 9px}
+.tm{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 10px}@media(max-width:480px){.tm{grid-template-columns:repeat(3,1fr)}}.tm button{text-align:center;font-size:.930rem;font-weight:500;line-height:1.200}.tm span{display:grid;gap:5px;align-content:center;height:82px;border-radius:16px;padding:12px;background:var(--ar),var(--z);background-size:var(--cr),auto;box-shadow:inset 0 0 0 1px #8888;margin-bottom:6px}.tm i{height:9px;border-radius:5px;background:var(--t);width:72%}.tm i:nth-child(2){background:var(--k);width:100%;height:13px;box-shadow:inset 0 0 0 1px var(--c)}.tm i:nth-child(3){background:var(--a);width:52%;height:13px}.tm [aria-pressed=true]{font-weight:700}.tm [aria-pressed=true] span{outline:3px solid var(--sec);outline-offset:3px}
+</style></head><body><main id="e"></main><dialog id="g" aria-labelledby="gb"></dialog>
+<script>
+// Sorular sorular/<ders>-<donem>.json dosyalarında: [{id,konu,no,z,k,sut,q:[{s:soru,o:[5 şık],d:doğru,a:[5 açıklama] ya da tek metin}]}]
+const PA=parent!==self&&parent.SORULAR||null,[DERS,DON]=(location.hash.slice(1)||'gelisim-vize').split('-');
+if(!PA)location.replace('./#sorular-'+DERS+'-'+DON);
+let TESTLER=[];
+const TEMA=[['acik','Açık'],['koyu','Koyu'],['siyah','Simsiyah'],['kagit','Eski kâğıt'],['defter','Kareli defter'],['tahta','Kara tahta'],['okyanus','Okyanus'],['gunbatimi','Gün batımı'],['lavanta','Lavanta'],['mor','Mor gece'],['seker','Şeker'],['nane','Nane']];
+const H='ABCDE',$=s=>document.querySelector(s),kok=document.documentElement,bel={};
+const oku=(k,v)=>{try{return JSON.parse(localStorage.getItem('adn-'+k))??v}catch(e){return bel[k]??v}},yaz=(k,v)=>{bel[k]=v;try{localStorage.setItem('adn-'+k,JSON.stringify(v))}catch(e){}};
+const ic=p=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`,OK=ic('M5 12.500l4.500 4.500L19 7.500'),X=ic('M6.500 6.500l11 11M17.500 6.500l-11 11'),GE=ic('M15 5l-7 7 7 7'),RE=ic('M12 3.500a8.500 8.500 0 1 0 0 17c1.500 0 2-1 1.500-2.200-.600-1.600.3-2.800 2-2.800h2c1.700 0 3-1.300 3-3.500 0-4.700-3.800-8.500-8.500-8.500ZM8 10.500h.010M12 7.500h.010M16 10.500h.010M7.500 14.500h.010');
+let g=oku('soru-gorunum',{t:PA?.koyu?'koyu':'acik',b:'o',y:'ic'}),kay=oku('testler',{}),ek='yuk',don=DON==='final'?'Final':'Vize',T=null,m=null;
+// kay[id]={son:{cv,d,n}, ara:{cv,c}}   m={cv,c,liste,tur:'test'|'yanlis'|'bak'}
+const uyg=()=>{kok.dataset.t=g.t;kok.dataset.b=g.b};
+const say=(cv,l)=>{let d=0,y=0;l.forEach(i=>{if(cv[i]!=null)cv[i]===T.q[i].d?d++:y++});return[d,y]};
+const hep=t=>t.q.map((_,i)=>i);
+const TAM=()=>PA?.tamVar?`<button class="yv" data-tam aria-label="${PA.tamda()?'Tam ekrandan çık':'Tam ekran'}" title="${PA.tamda()?'Tam ekrandan çık':'Tam ekran'}">${ic(PA.tamda()?'M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5':'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5')}</button>`:'';
+const testAd=t=>(t.z||'Test')+(t.k?' '+t.k:'');
+const RB=`<button class="yv" data-gor aria-label="Tema ve görünüm">${RE}</button>`;
+const kutu=t=>{const k=kay[t.id]||{},n=t.q.length,z={Kolay:1,Orta:2,Zor:3}[t.z],ar=k.ara&&Object.keys(k.ara.cv).length;
+ return `<button data-test="${TESTLER.indexOf(t)}" ${t.sut?`style="grid-column:${t.sut}"`:''}><b>${testAd(t)}${z?`<span class="nk" aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=z?'o':''}"></i>`).join('')}</span>`:''}</b><small>${ar?`${ar} / ${n} çözüldü`:n+' soru'}</small>${ar?'<span class="bas">Devam et</span>':k.son?`<span class="pu">${k.son.d} <span>/ ${n} doğru</span></span><span class="ck" aria-hidden="true"><i style="width:${k.son.d/n*100}%"></i><i style="flex:1${k.son.d===n?';display:none':''}"></i></span>`:'<span class="bas">Başla</span>'}</button>`};
+const EK={
+yuk:()=>`<div class="ub"><button class="yv" data-cik aria-label="Derse dön">${GE}</button></div><p class="bk" role="status">Sorular açılıyor</p>`,
+hata:()=>`<div class="ub"><button class="yv" data-cik aria-label="Derse dön">${GE}</button></div><div class="bk"><p>Sorular açılamadı. İnternetini kontrol edip yeniden dene.</p><button class="bt" data-tekrar>Yeniden dene</button></div>`,
+liste:()=>{let d=0,y=0,c=0;TESTLER.forEach(t=>{const s=kay[t.id]?.son;if(s){d+=s.d;y+=s.n-s.d;c++}});const kn=[...new Set(TESTLER.map(t=>t.konu))];
+ return `<div class="ub"><button class="yv" data-cik aria-label="Derse dön">${GE}</button><span><b style="font-size:1.450rem;letter-spacing:-.02em" role="heading" aria-level="1">Sorular</b><small>${PA.ad}</small></span>${TAM()}${RB}</div><div class="sg" style="margin-top:16px">${['Vize','Final'].map(x=>`<button data-don="${x}" aria-pressed="${x===don}">${x}</button>`).join('')}</div>${`<div class="oz"><div class="d"><b>${d}</b>doğru</div><div class="y"><b>${y}</b>yanlış</div><div><b>${c}<span style="font-size:1.100rem;font-weight:500"> / ${TESTLER.length}</span></b>test bitti</div></div>${kn.map(k=>`<section class="kn"><h2>${(n=>n?`<small>Ünite ${n}</small>`:'')(TESTLER.find(t=>t.konu===k).no)}${k}</h2><div class="ts">${TESTLER.filter(t=>t.konu===k).map(kutu).join('')}</div></section>`).join('')}`}`},
+coz:()=>{const i=m.liste[m.c],q=T.q[i],a=m.cv[i],b=a!=null,[d,y]=say(m.cv,m.liste),dz=Array.isArray(q.a),iç=dz&&g.y==='ic',son=m.c===m.liste.length-1,ks=m.liste.filter(x=>m.cv[x]==null).length;
+ return `<div class="ub"><button class="yv" data-geri aria-label="Testlere dön">${GE}</button><span><b>${T.konu}</b><small>${m.tur==='yanlis'?'Yanlış tekrarı':m.tur==='bak'?'Cevapların':testAd(T)}</small></span><span class="sc" role="status"><span class="d" aria-label="${d} doğru">${OK}${d}</span><span class="y" aria-label="${y} yanlış">${X}${y}</span></span>${RB}</div>
+ <div class="no">${m.liste.map((x,j)=>`<button data-git="${j}" class="${m.cv[x]==null?'':m.cv[x]===T.q[x].d?'d':'y'}" ${j===m.c?'aria-current="step"':''} aria-label="Soru ${j+1}">${j+1}</button>`).join('')}</div>
+ <p class="sn">Soru ${m.c+1} / ${m.liste.length}</p><div class="so" role="heading" aria-level="1" tabindex="-1">${q.s}</div>
+ <div class="sl">${q.o.map((o,j)=>{const k=b?(j===q.d?'d':j===a?'y':''):'';return `<button class="sk ${k}" data-sik="${j}" ${b?'disabled':''}><i>${H[j]}</i><b>${o}</b>${k==='d'?OK:k==='y'?X:'<span></span>'}${b&&iç?`<p>${q.a[j]}</p>`:''}</button>`}).join('')}</div>
+ ${b&&!iç?`<div class="ak"><h2>Açıklama</h2><p>${dz?q.a[q.d]:q.a}</p>${dz?`<dl>${q.o.map((o,j)=>j===q.d?'':`<dt>${o}</dt><dd>${q.a[j]}</dd>`).join('')}</dl>`:''}</div>`:''}
+ <div class="al">${m.c?`<button class="bt iki" data-git="${m.c-1}" aria-label="Önceki soru">${GE}</button>`:''}${m.tur==='bak'&&son?'<button class="bt" data-sonuc>Sonuca dön</button>':son&&!ks?'<button class="bt" data-bitir>Sonucu gör</button>':son?`<button class="bt" data-bos ${b?'':'disabled'}>${b?`Boş bıraktığın ${ks} soru var`:'Bir şık seç'}</button>`:`<button class="bt" data-git="${m.c+1}">${b?'Sonraki soru':'Geç'}</button>`}</div>`},
+sonuc:()=>{const ya=m&&m.tur==='yanlis',n=ya?m.liste.length:T.q.length,d=ya?say(m.cv,m.liste)[0]:kay[T.id].son.d;
+ return `<div class="ub"><button class="yv" data-geri aria-label="Testlere dön">${GE}</button><span><b>${T.konu}</b><small>${testAd(T)}</small></span>${TAM()}${RB}</div><div class="so2"><div class="hl" style="--p:${d/n*100}%"><span>${d} / ${n}<small>doğru</small></span></div><h1>${d===n?'Hepsi doğru, harika!':d/n>=.6?'Güzel gidiyorsun':'Biraz daha tekrar iyi gelir'}</h1><p>${ya?'Yanlış tekrarı. Testin asıl sonucu değişmedi.':`${d} doğru, ${n-d} yanlış`}</p>${!ya&&d<n?'<button class="bt" data-yan>Yanlışları tekrar çöz</button>':''}<button class="bt ${!ya&&d<n?'iki':''}" data-bas>Testi baştan çöz</button>${ya?'':'<button class="bt iki" data-bak>Cevaplarıma bak</button>'}<button class="bt iki" data-geri>Testlere dön</button></div>`}
+};
+function ciz(u){$('#e').innerHTML=EK[ek]();const n=$('.no [aria-current]');if(n){const p=n.parentNode;p.scrollLeft=n.offsetLeft-p.offsetLeft-p.clientWidth/2+21}if(u)scrollTo(0,0)}
+const sakla=()=>{if(m.tur==='test'){kay[T.id]={...kay[T.id],ara:{cv:m.cv,c:m.c}};yaz('testler',kay)}};
+const it=()=>{if(!history.state?.ic)history.pushState({ic:1},'')};
+function basla(tur,l,cv={},c=0){it();m={tur,liste:l||hep(T),cv,c};ek='coz';ciz(1)}
+const pencere=()=>{$('#g').innerHTML=`<div class="dg"><header><h2 id="gb">Görünüm</h2><button class="yv" data-kapat aria-label="Kapat">${X}</button></header><div class="tm">${TEMA.map(([k,a])=>`<button data-tema="${k}" aria-pressed="${g.t===k}" style="--sec:var(--t)"><span data-t="${k}"><i></i><i></i><i></i></span>${a}</button>`).join('')}</div><h3>Açıklamalar</h3><div class="sg">${[['ic','Şıkların içinde'],['alt','Hepsi en altta']].map(([k,a])=>`<button data-yer="${k}" aria-pressed="${g.y===k}">${a}</button>`).join('')}</div><h3>Yazı boyutu</h3><div class="sg">${[['k','Küçük'],['o','Orta'],['b','Büyük']].map(([k,a])=>`<button data-boy="${k}" aria-pressed="${g.b===k}">${a}</button>`).join('')}</div></div>`};
+document.addEventListener('click',e=>{if(e.target.id==='g')return $('#g').close();const b=e.target.closest('button');if(!b)return;const x=b.dataset;
+ if(x.test){T=TESTLER[+x.test];const k=kay[T.id]||{};if(k.ara&&Object.keys(k.ara.cv).length)basla('test',0,k.ara.cv,k.ara.c);else if(k.son){it();m=null;ek='sonuc';ciz(1)}else basla('test')}
+ else if(x.don){if(x.don!==don){don=x.don;yukle()}}
+ else if('cik' in x)PA.cik();
+ else if('tam' in x)PA.tam();
+ else if('tekrar' in x)yukle();
+ else if('gor' in x){pencere();$('#g').showModal()}
+ else if('kapat' in x)$('#g').close();
+ else if(x.tema||x.yer||x.boy){if(x.tema)g.t=x.tema;if(x.yer)g.y=x.yer;if(x.boy)g.b=x.boy;yaz('soru-gorunum',g);uyg();const s=$('#g').scrollTop;pencere();$('#g').scrollTop=s;$(x.tema?`[data-tema=${x.tema}]`:x.yer?`[data-yer=${x.yer}]`:`[data-boy=${x.boy}]`).focus();ciz()}
+ else if('geri' in x){if(history.state?.ic)history.back();else listeye()}
+ else if(x.git){m.c=+x.git;sakla();ciz(1)}
+ else if('bos' in x){m.c=m.liste.findIndex(i=>m.cv[i]==null);sakla();ciz(1)}
+ else if(x.sik){const i=m.liste[m.c];if(m.cv[i]!=null)return;m.cv[i]=+x.sik;sakla();const y=scrollY;ciz();scrollTo(0,y);$('.al .bt:last-child').focus({preventScroll:true})}
+ else if('bitir' in x){if(m.tur==='test'){kay[T.id]={son:{cv:m.cv,d:say(m.cv,m.liste)[0],n:T.q.length}};yaz('testler',kay)}ek='sonuc';ciz(1)}
+ else if('sonuc' in x){m=null;ek='sonuc';ciz(1)}
+ else if('bas' in x)basla('test');
+ else if('yan' in x){const s=kay[T.id].son;basla('yanlis',hep(T).filter(i=>s.cv[i]!==T.q[i].d))}
+ else if('bak' in x)basla('bak',0,kay[T.id].son.cv);
+});
+let ly=0;const listeye=()=>{ek='liste';m=null;ciz();scrollTo(0,ly)};
+addEventListener('popstate',()=>{if(ek!=='liste'&&TESTLER.length)listeye()});
+addEventListener('scroll',()=>{if(ek==='liste')ly=scrollY},{passive:true});
+parent.document.addEventListener('fullscreenchange',()=>{const b=$('[data-tam]');if(b)b.outerHTML=TAM()});
+document.addEventListener('keydown',e=>{if(ek!=='coz'||$('#g').open||e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLocaleUpperCase('tr'),n=H.indexOf(k)>=0?H.indexOf(k):'12345'.indexOf(k);
+ if(k.length===1&&n>=0)$(`[data-sik="${n}"]:not([disabled])`)?.click();else if(e.key==='ArrowRight'&&m.c<m.liste.length-1)$(`.no [data-git="${m.c+1}"]`).click();else if(e.key==='ArrowLeft'&&m.c)$(`.no [data-git="${m.c-1}"]`).click()});
+async function yukle(){ek='yuk';TESTLER=[];ly=0;uyg();ciz(1);const d=don;PA.donem(d);
+ try{const y=await fetch('sorular/'+DERS+'-'+d.toLowerCase()+'.json?v=1');if(!y.ok)throw 0;const t=await y.json();if(d!==don)return;TESTLER=t;ek='liste'}catch(e){if(d!==don)return;ek='hata'}ciz(1);PA.hazir()}
+if(PA)yukle();
+</script></body></html>

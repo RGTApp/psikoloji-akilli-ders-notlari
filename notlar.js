@@ -1,14 +1,14 @@
 // Sitedeki dersler ve notlar. Yeni not eklemek için ilgili dersin "notlar" listesine satır eklenir:
 // { donem:'Vize', baslik:'Konu Anlatımı', kapsam:'1.–8. haftalar', sayfa:71, dosya:'notlar/istatistik-vize-konu-anlatimi.pdf' }
 window.DERSLER = [
-  { id:'gelisim',    ad:'Gelişim Psikolojisi I',                         renk:'#b3343c', yazi:'#fff', notlar:[
+  { id:'gelisim',    ad:'Gelişim Psikolojisi I',                         renk:'#b3343c', yazi:'#fff', sorular:{ Vize:[54,870], Final:[57,975] }, notlar:[
       { donem:'Vize',  tur:'akilli', baslik:'Akıllı Not', kapsam:'99 sayfa, 720 soru, sınav provası', dosya:'notlar/gelisim-akilli-not.html?vize',  depo:'gp1-sekme' },
       { donem:'Final', tur:'akilli', baslik:'Akıllı Not', kapsam:'98 sayfa, 675 soru, sınav provası', dosya:'notlar/gelisim-akilli-not.html?final', depo:'gp1-sekme' },
       { donem:'Vize',  baslik:'Konu Anlatımı', kapsam:'1.–7. haftalar, genetik, doğum öncesi', sayfa:66, dosya:'notlar/gelisim-vize-konu-anlatimi.pdf' },
       { donem:'Final', baslik:'Konu Anlatımı', kapsam:'11.–15. haftalar', sayfa:69, dosya:'notlar/gelisim-final-konu-anlatimi.pdf' } ] },
   { id:'arastirma',  ad:'Davranış Bilimlerinde Araştırma Yöntemleri I', renk:'#1f7350', yazi:'#fff', notlar:[] },
   { id:'deneysel',   ad:'Deneysel Psikoloji I: Öğrenme',                 renk:'#2b579b', yazi:'#fff', notlar:[] },
-  { id:'sosyal',     ad:'Sosyal Psikoloji I',                            renk:'#75407f', yazi:'#fff', notlar:[
+  { id:'sosyal',     ad:'Sosyal Psikoloji I',                            renk:'#75407f', yazi:'#fff', sorular:{ Vize:[30,510], Final:[34,630] }, notlar:[
       { donem:'Vize',  tur:'akilli', baslik:'Akıllı Not', kapsam:'83 sayfa, 360 soru, sınav provası', dosya:'notlar/sosyal-akilli-not.html?vize',  depo:'sosyal-sekme' },
       { donem:'Final', tur:'akilli', baslik:'Akıllı Not', kapsam:'68 sayfa, 330 soru, sınav provası', dosya:'notlar/sosyal-akilli-not.html?final', depo:'sosyal-sekme' },
       { donem:'Vize',  baslik:'Konu Anlatımı', kapsam:'1.–8. haftalar',  sayfa:71, dosya:'notlar/sosyal-vize-konu-anlatimi.pdf' },
