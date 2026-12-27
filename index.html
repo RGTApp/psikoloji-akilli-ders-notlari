@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Psikoloji Akıllı Ders Notları</title>
+<meta name="description" content="Psikoloji 2. sınıf ders notları, vize ve final.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='21' width='26' height='7' rx='1.5' fill='%23b3343c'/%3E%3Crect x='6' y='13' width='22' height='7' rx='1.5' fill='%232b579b'/%3E%3Crect x='4' y='5' width='21' height='7' rx='1.5' fill='%23e0a526'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Bricolage;src:url(fonts/bricolage-grotesque-latin.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Bricolage;src:url(fonts/bricolage-grotesque-latin-ext.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:Figtree;src:url(fonts/figtree-latin.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-latin-ext.woff2) format('woff2');font-weight:300 900;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1EFF,U+20A0-20C0}
+:root{color-scheme:light;--bg:#e9edf1;--yuz:#fff;--ink:#18212c;--soluk:#566373;--cizgi:#cbd3dc;--masa:#b9c3ce}
+:root[data-tema=koyu]{color-scheme:dark;--bg:#12171d;--yuz:#1c232c;--ink:#e9eef4;--soluk:#9ba8b7;--cizgi:#303a46;--masa:#35404d}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.5 Figtree,system-ui,sans-serif;min-height:100dvh}
+button,a{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer;text-align:left}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.kap{max-width:680px;margin:auto;padding:18px 20px 40px;min-height:100dvh;display:flex;flex-direction:column}
+.ust{display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.ust button{min-height:44px;color:var(--soluk);font-weight:600}
+.ust button:hover{color:var(--ink)}
+.ust .tema{margin-left:auto}
+main{flex:1;display:flex;flex-direction:column}
+h1,h2{font-family:Bricolage,Figtree,sans-serif;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2.4rem,10vw,4rem);line-height:1;margin:clamp(20px,6vh,56px) 0 12px}
+.alt{color:var(--soluk);margin-bottom:clamp(28px,6vh,56px)}
+/* kitap yığını */
+.yigin{display:grid;gap:3px;border-bottom:6px solid var(--masa);padding-bottom:0}
+.kitap{--k:0px;width:calc(100% - 26px);margin-left:var(--k);min-height:66px;padding:12px 18px;border-radius:5px 3px 3px 5px;background:var(--r);color:var(--y);display:flex;align-items:center;gap:14px;justify-content:space-between;transition:transform .18s ease-out;
+ box-shadow:inset 0 2px 0 #ffffff30,inset 0 -3px 0 #00000026}
+.kitap:nth-child(2){--k:18px}.kitap:nth-child(3){--k:6px}.kitap:nth-child(4){--k:24px}.kitap:nth-child(5){--k:10px}
+.kitap:hover,.kitap:focus-visible{transform:translateX(10px)}
+.kitap b{font:650 1.08rem/1.2 Bricolage,sans-serif}
+.kitap span{font-size:.9rem;white-space:nowrap}
+/* ders sayfası */
+.kapak{background:var(--r);color:var(--y);border-radius:6px;padding:28px 24px;margin:14px 0 28px;box-shadow:inset 0 -4px 0 #00000026}
+.kapak h2{font-size:clamp(1.6rem,6vw,2.3rem);line-height:1.1}
+h3{font:650 1.15rem Bricolage,sans-serif;margin:0 0 6px}
+.not{display:flex;align-items:center;gap:12px;border-top:1px solid var(--cizgi);padding:6px 0}
+.not:last-child{border-bottom:1px solid var(--cizgi)}
+.not .ac{flex:1;padding:10px 0;text-decoration:none}
+.not .ac b{display:block;font-weight:600}.not .ac:hover b{text-decoration:underline;text-underline-offset:3px}
+.not small{color:var(--soluk);font-size:.92rem}
+.indir{padding:10px 4px;color:var(--soluk);font-weight:600;text-decoration:none}.indir:hover{color:var(--ink)}
+section{margin-bottom:30px}
+.bos{color:var(--soluk)}
+footer{color:var(--soluk);font-size:.92rem;padding-top:36px}
+@media (prefers-reduced-motion:reduce){.kitap{transition:none}}
+</style>
+</head>
+<body>
+<div class="kap">
+  <div class="ust"><button id="geri" hidden>← Dersler</button><button class="tema" id="tema"></button></div>
+  <main id="ana"></main>
+  <footer>Hazırlayan: Numan İsem</footer>
+</div>
+<script src="notlar.js"></script>
+<script>
+const $=i=>document.getElementById(i), D=window.DERSLER;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const renk=d=>`style="--r:${d.renk};--y:${d.yazi}"`;
+let tema; try{tema=localStorage.getItem('adn-tema')}catch(e){}
+tema=tema||(matchMedia('(prefers-color-scheme:dark)').matches?'koyu':'acik');
+function temaKur(){document.documentElement.dataset.tema=tema;$('tema').textContent=tema==='koyu'?'Açık tema':'Koyu tema'}
+$('tema').onclick=()=>{tema=tema==='koyu'?'acik':'koyu';temaKur();try{localStorage.setItem('adn-tema',tema)}catch(e){}};
+function ciz(id){
+  const d=D.find(x=>x.id===id); $('geri').hidden=!d;
+  document.title=(d?d.ad+' | ':'')+'Psikoloji Akıllı Ders Notları';
+  if(!d){
+    $('ana').innerHTML=`<h1>Psikoloji<br>Akıllı Ders Notları</h1><p class="alt">2. sınıf, 1. dönem. Dersini seç, notunu aç.</p>
+    <nav class="yigin" aria-label="Dersler">${D.map(d=>`<button class="kitap" data-id="${d.id}" ${renk(d)}><b>${esc(d.ad)}</b><span>${d.notlar.length?d.notlar.length+' not':'Yakında'}</span></button>`).join('')}</nav>`;
+  }else{
+    const donem=[...new Set(d.notlar.map(n=>n.donem))];
+    $('ana').innerHTML=`<div class="kapak" ${renk(d)}><h2>${esc(d.ad)}</h2></div>`+
+    (donem.map(k=>`<section><h3>${esc(k)}</h3>${d.notlar.filter(n=>n.donem===k).map(n=>`<div class="not"><a class="ac" href="${esc(n.dosya)}" target="_blank" rel="noopener"><b>${esc(n.baslik)}</b>${n.sayfa?`<small>${n.sayfa} sayfa</small>`:''}</a><a class="indir" href="${esc(n.dosya)}" download aria-label="${esc(n.baslik)} indir">İndir</a></div>`).join('')}</section>`).join('')
+    ||'<p class="bos">Bu dersin notları yakında burada olacak.</p>');
+  }
+  scrollTo(0,0);
+}
+function git(id){try{history.pushState({id},'',id?'#'+id:location.pathname)}catch(e){} ciz(id)}
+$('ana').onclick=e=>{const b=e.target.closest('[data-id]');if(b)git(b.dataset.id)};
+$('geri').onclick=()=>git('');
+addEventListener('popstate',()=>ciz(location.hash.slice(1)));
+temaKur();ciz(location.hash.slice(1));
+</script>
+</body>
+</html>
