@@ -291,7 +291,7 @@ const testSay=(d,x)=>{const k=d.sorular?.[x];if(!k)return null;const v=Object.en
 function sorularAc(){
   const id=yer.id,f=$('akf'),no=oturum;
   window.SORULAR={ad:bul(id).ad,koyu:koyu(),cik,tam:tamDegis,tamda,tamVar:document.fullscreenEnabled,hazir:()=>{if(!f.parentNode.classList.contains('acik')){f.parentNode.classList.add('acik');f.contentWindow.focus()}},donem:x=>{if(no!==oturum||x===yer.donem)return;yer={...yer,donem:x};try{history.replaceState(yer,'',hash())}catch(e){}}};
-  f.src='sorular.html#'+id+'-'+yer.donem.toLowerCase();
+  f.src='sorular.html?v=2#'+id+'-'+yer.donem.toLowerCase();
 }
 // akıllı not kendi sayfasında çalışır, buradan yalnızca geri dönüş, tam ekran ve kaldığın yer alınır
 function akilliAc(){
