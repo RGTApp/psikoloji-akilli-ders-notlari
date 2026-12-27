@@ -56,11 +56,6 @@ h2{font-size:1.2rem;letter-spacing:-.01em;margin:28px 0 12px}
 .sg{display:flex;background:var(--k);border-radius:calc(16px*var(--ks));padding:5px;gap:4px}
 .sg button{flex:1;min-height:44px;padding:4px 6px;border-radius:calc(12px*var(--ks));text-align:center;font-weight:500;color:var(--s);line-height:1.15}
 .sg button[aria-pressed=true]{background:var(--v);color:#fff}[data-tema=koyu] .sg button[aria-pressed=true]{background:#eef1f6;color:#14171f}
-.not{display:flex;align-items:stretch;gap:8px;margin-top:10px}
-.not .na{flex:1;display:flex;align-items:center;gap:14px;background:var(--k);border-radius:calc(18px*var(--ks));padding:15px 16px;min-width:0}.not .na:hover,.not .in:hover{background:var(--c)}
-.not .na span{flex:1;line-height:1.3}.not small{display:block;color:var(--s)}.not .na>.i:first-child{width:28px;height:28px}
-.not .in{display:flex;align-items:center;gap:8px;background:var(--k);border-radius:calc(18px*var(--ks));padding:0 18px;font-weight:600;text-decoration:none}
-@media(max-width:460px){.not .in{flex-direction:column;justify-content:center;gap:3px;padding:0 13px;font-size:.88rem}}
 /* okuyucu */
 .kap[data-s=oku]{max-width:none;padding:0;height:100dvh;min-height:0;overflow:hidden}.kap[data-s=oku]~.sk{display:none}.kap[data-s=oku] main{display:flex;flex-direction:column;min-height:0}
 .ok{background:var(--z);border-bottom:1px solid var(--c);display:flex;align-items:center;gap:8px;padding:8px 12px;flex:none}
@@ -120,7 +115,7 @@ h2{font-size:1.2rem;letter-spacing:-.01em;margin:28px 0 12px}
 #ht{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--t);color:var(--z);border-radius:14px;padding:11px 18px;z-index:6;width:max-content;max-width:calc(100vw - 40px)}
 
 /* === geniş düzen === */
-.kap{max-width:1100px}.kap[data-s=ozel],.kap[data-s=ayarlar],.kap[data-s=ders]{max-width:760px}
+.kap{max-width:1100px}.kap[data-s=ozel],.kap[data-s=ayarlar]{max-width:760px}.kap[data-s=ders]{max-width:1040px}
 b,h1,h2{font-weight:700}
 .bas{display:grid;grid-template-columns:auto 1fr auto auto;gap:14px 10px;align-items:center;margin-bottom:16px}
 .lg{width:50px;height:50px;border-radius:calc(15px*var(--ks));background:var(--a);color:#14171f;padding:9px}.lg svg{width:100%;display:block}
@@ -149,7 +144,16 @@ b,h1,h2{font-weight:700}
 .kapak{position:relative;overflow:hidden;display:flex;height:236px;min-height:0;padding:20px;margin-top:14px}
 .kapak img{position:absolute;right:0;top:14px;width:calc(100% - 76px);max-width:355px;height:auto}
 .kapak .g{position:relative;width:54px;flex:none}.kapak b{position:relative;font-size:1.5rem;font-weight:700;line-height:1.1;letter-spacing:-.025em}
-@media(min-width:600px){.kapak{height:170px;padding:18px 22px 20px}.kapak img{top:0;width:355px}.kapak .g{width:66px}.kapak b{font-size:1.6rem;max-width:calc(100% - 320px)}}
+@media(min-width:600px){.kapak b{max-width:calc(100% - 360px)}.kapak{height:170px;padding:18px 22px 20px}.kapak img{top:0;width:355px}.kapak .g{width:66px}.kapak b{font-size:1.6rem;max-width:calc(100% - 320px)}}
+/* ders sayfası kutuları */
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:calc(16px*var(--ks));font-weight:700;background:var(--a);color:#14171f;white-space:nowrap;text-decoration:none}.bt:hover{filter:brightness(1.07)}.bt .i{width:19px;height:19px;stroke-width:2.4}.bt.iki2{background:color-mix(in srgb,var(--t) 11%,transparent);color:var(--t)}
+.aks{margin-top:14px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;padding:22px 28px 22px 24px;border-radius:calc(26px*var(--ks));background:linear-gradient(120deg,#2d3468,#4a3f91);color:#fff}.aks h2{font-size:1.85rem;margin:0 0 4px;letter-spacing:-.02em;line-height:1.12}.aks p{color:#d5d6f2;line-height:1.35}
+.ek{display:block;width:214px;height:130px;border:5px solid #14171f;border-radius:calc(15px*var(--ks));overflow:hidden;background:#e2eaf4;box-shadow:0 10px 26px #0005}.ek img{width:100%;height:auto;display:block}
+.iki{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:14px;align-items:start}.don{padding:20px;border-radius:calc(26px*var(--ks));background:color-mix(in srgb,var(--p) 30%,var(--k));scroll-margin-top:12px}:root:not([data-tema=koyu]) .don{background:color-mix(in srgb,var(--p) 16%,#fff)}
+.don h2{font-size:1.85rem;margin:0 0 14px;line-height:1.12;letter-spacing:-.02em;display:flex;align-items:baseline;gap:10px}.don h2 small{font-size:1rem;font-weight:500;letter-spacing:0;opacity:.78;line-height:1.25}.don p,.srb small{color:color-mix(in srgb,var(--t) 78%,transparent)}
+.pdf{display:grid;grid-template-columns:190px 1fr;gap:18px}.pdf>button{align-self:start}.pdf img{width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 10px 26px #0006;transition:transform .18s}.pdf>button:hover img{transform:translateY(-4px)}.pdf>div{display:flex;flex-direction:column;gap:5px}.pdf h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.15}.pdf .cu{display:block;background:color-mix(in srgb,var(--t) 16%,transparent);margin-top:4px}.dg3{margin-top:auto;padding-top:12px;display:grid;gap:9px}
+.srb{width:100%;margin-top:18px;background:color-mix(in srgb,var(--z) 62%,transparent);border-radius:calc(20px*var(--ks));padding:12px 18px 12px 12px;display:grid;grid-template-columns:74px 1fr auto;gap:14px;align-items:center;line-height:1.3}.srb:hover{background:var(--z)}.srb img{width:74px;height:auto;display:block}.srb b{font-size:1.15rem}.srb small{display:block}
+@media(max-width:760px){.kap[data-s=ders]{padding-inline:14px}.aks{grid-template-columns:104px 1fr;gap:14px;padding:18px}.aks .ek{width:104px;height:96px;border-width:4px}.aks .ek img{width:230px;max-width:none}.aks h2{font-size:1.45rem}.aks .bt{grid-column:1/-1}.iki{gap:10px}.don{padding:12px;border-radius:calc(22px*var(--ks))}.don h2{font-size:1.45rem;flex-direction:column;gap:2px;margin-bottom:10px}.don h2 small{font-size:.9rem;min-height:2.5em}.pdf{grid-template-columns:1fr;gap:10px}.don .bt{padding:0 8px}.srb{grid-template-columns:1fr;gap:6px;padding:12px;margin-top:10px}.srb img{width:84px}.srb>.i{display:none}}
 /* liste görünümü */
 .iz.liste{grid-template-columns:1fr;gap:10px}.liste .dr:nth-child(n){grid-column:1;min-height:0;display:grid;grid-template-columns:auto 1fr 44px;align-items:center;gap:12px 16px;padding:14px}
 .liste .dr>svg{margin:0;width:42px}.liste .dr .ac{margin:0}.liste .im2{position:relative;right:auto;top:auto;grid-column:3;grid-row:1}.liste .ch{grid-column:1/-1}
@@ -174,7 +178,7 @@ b,h1,h2{font-weight:700}
 <div class="kap" id="kap"><main id="ana"></main></div>
 <nav class="sk" aria-label="Sayfalar"><div id="sk"></div></nav>
 <div id="ht" role="status" hidden></div>
-<script src="notlar.js?v=3"></script>
+<script src="notlar.js?v=4"></script>
 <script>
 const $=i=>document.getElementById(i), D=window.DERSLER, bul=id=>D.find(d=>d.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -233,8 +237,11 @@ ${pano(son&&ay.devam&&bul(son.id)?son:null)}
 oku:()=>{const d=bul(yer.id),n=notBul(yer.id,yer.dosya);return `<div class="ok"><button class="yv" data-cik aria-label="Derse dön">${ic(P.geri)}</button><div class="ad"><b>${ad(d)}</b><small>${esc(n.donem+', '+n.baslik.toLocaleLowerCase('tr'))}</small></div><div class="arc"><div class="md" role="group" aria-label="Sayfa düzeni">${[['asagi','Aşağı kaydır'],['yana','Sayfa sayfa']].map(([m,y])=>`<button data-omod="${m}" aria-pressed="${oz.omod===m}" aria-label="${y}" title="${y}">${ic(P[m])}<span>${y}</span></button>`).join('')}</div><div class="yk">${ic(P.buyut)}<input id="yks" type="range" min="0" max="100" step="1" value="33" aria-label="Yakınlaştırma"><button data-yuz aria-label="Yakınlaştırmayı sıfırla" title="Sıfırla">%100</button></div></div><label class="sf"><input id="sno" type="number" inputmode="numeric" min="1" value="${yerler[n.dosya]||1}" aria-label="Sayfa numarası"><span id="stop">/ ${n.sayfa||''}</span></label><a class="yv" href="${esc(n.dosya)}" download="${esc(indAd(d,n))}" aria-label="PDF’i indir" title="PDF’i indir">${ic(P.indir)}</a>${tamB(1)}</div><div class="okc" id="okc" tabindex="0"><div class="okd" role="status">Not açılıyor<span class="cu" style="--o:0%"><i></i></span></div></div><button class="yon" data-cevir="-1" aria-label="Önceki sayfa">${ic(P.geri)}</button><button class="yon" data-cevir="1" aria-label="Sonraki sayfa">${ic(P.ok)}</button>`},
 sorular:()=>`<div class="akf ko"><iframe id="akf" title="${ad(bul(yer.id))} soruları" allow="fullscreen" allowfullscreen></iframe></div>`,
 akilli:()=>`<div class="akf"><div class="okd" role="status">Akıllı not açılıyor</div><iframe id="akf" title="${ad(bul(yer.id))} akıllı notu" allow="fullscreen" allowfullscreen></iframe></div>`,
-ders:()=>{const d=bul(yer.id),l=d.notlar.filter(n=>n.donem===yer.donem);return `<div class="bs"><button class="yv" data-git="dersler" aria-label="Derslere dön">${ic(P.geri)}</button><span style="flex:1"></span>${tamB()}</div><div class="kapak" style="${st(d)}"><img src="kapaklar/${d.id}.svg?v=3" width="1065" height="510" alt="">${g(d.id)}<b>${ad(d)}</b></div><div style="margin-top:14px">${sg('yer',[['Vize','Vize'],['Final','Final']],yer.donem)}</div>
-${l.map(n=>`<div class="not"><button class="na" data-not="${d.notlar.indexOf(n)}">${ic(n.tur==='akilli'?P.akilli:P.dosya)}<span><b>${esc(n.baslik)}</b><small>${[n.kapsam,n.sayfa&&n.sayfa+' sayfa'].filter(Boolean).map(esc).join(', ')}</small>${yerler[n.dosya]>1?`<small>${yerler[n.dosya]}. sayfada kaldın</small>`:''}</span>${ic(P.ok)}</button>${n.tur==='akilli'?'':`<a class="in" href="${esc(n.dosya)}" download="${esc(indAd(d,n))}" aria-label="${esc(n.baslik)} PDF’ini indir">${ic(P.indir)}İndir</a>`}</div>`).join('')+(k=>k?`<div class="not"><button class="na" data-sorular>${ic(P.soru)}<span><b>Sorular</b><small>${k.test} test, ${k.soru} soru</small>${k.biten?`<small>${k.biten} test bitti</small>`:''}</span>${ic(P.ok)}</button></div>`:'')(testSay(d,yer.donem))||`<p class="yok">${yer.donem} notları yakında burada olacak.</p>`}`},
+ders:()=>{const d=bul(yer.id),ak=d.notlar.filter(n=>n.tur==='akilli'),kd=['Vize','Final'].filter(x=>d.notlar.some(n=>n.donem===x)||d.sorular?.[x]);if(ay.donem==='Final')kd.reverse();
+const ust=`<div class="bs"><button class="yv" data-git="dersler" aria-label="Derslere dön">${ic(P.geri)}</button><span style="flex:1"></span>${tamB()}</div><div class="kapak" style="${st(d)}"><img src="kapaklar/${d.id}.svg?v=3" width="1065" height="510" alt="">${g(d.id)}<b>${ad(d)}</b></div>`;
+if(!kd.length)return ust+'<p class="yok" style="padding-top:20px">Bu dersin notları yakında burada olacak.</p>';
+let ka='';if(ak.length){const n=akSon(d),p=yerler[n.dosya];ka=`<section class="aks"><span class="ek"><img src="kapaklar/${d.id}-not.webp" width="720" height="450" alt=""></span><div><h2>Akıllı Not</h2><p>${p>1?`${n.donem}, ${p}. sayfada kaldın`:'Vize ve final tek notta.'}<br>${esc(d.akilli||'')}</p></div><button class="bt" data-not="${d.notlar.indexOf(n)}">${p>1?'Devam et':'Notu aç'}</button></section>`}
+return ust+ka+`<div class="iki">${kd.map(x=>{const l=d.notlar.filter(n=>n.donem===x&&n.tur!=='akilli'),k=testSay(d,x);return `<section class="don" id="don-${x}" style="--p:${l[0]?.renk||d.renk}"><h2>${x}<small>${esc(l[0]?.kapsam||'')}</small></h2>${l.map(n=>{const p=yerler[n.dosya];return `<div class="pdf"><button data-not="${d.notlar.indexOf(n)}" tabindex="-1" aria-hidden="true"><img src="${n.kapak}" width="560" height="792" alt=""></button><div><h3>${esc(n.baslik)}</h3><p>${n.sayfa} sayfa</p>${p>1?`<p>${p}. sayfada kaldın</p><span class="cu" style="--o:${p/n.sayfa*100}%"><i></i></span>`:''}<div class="dg3"><button class="bt" data-not="${d.notlar.indexOf(n)}" aria-label="${x} ${esc(n.baslik)}, ${p>1?'devam et':'oku'}">${p>1?'Devam et':'Oku'}</button><a class="bt iki2" href="${esc(n.dosya)}" download="${esc(indAd(d,n))}" aria-label="${x} ${esc(n.baslik)} PDF’ini indir">${ic(P.indir)}İndir</a></div></div></div>`}).join('')}${k?`<button class="srb" data-sorular="${x}"><img src="kapaklar/sorular.svg" width="260" height="220" alt=""><span><b>Sorular</b><small>${k.test} test, ${k.soru} soru</small>${k.biten?`<small>${k.biten} test bitti</small>`:''}</span>${ic(P.ok)}</button>`:''}</section>`}).join('')}</div>`},
 ozel:()=>`<div class="bs"><h1>Özelleştir</h1><button class="dg" data-ozsifir>Varsayılana dön</button></div>
 <div class="on" inert aria-hidden="true">${pano(son||{id:'istatistik',donem:'Vize',baslik:'Ders Notu',sayfa:24,toplam:72})}<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">${D.slice(0,2).map(kutu).join('')}</div></div>
 <div class="gr"><b>Tema</b>${sg('tema',[['acik','Açık'],['koyu','Koyu'],['cihaz','Cihazla aynı']],oz.tema)}</div>
@@ -249,7 +256,7 @@ ${anahtar('hareket',oz.hareket==='var','Geçiş animasyonları','Renk ve düğme
 <div class="gr fare"><b>Fare tekerleği</b>${sg('oteker',[['kaydir','Sayfayı kaydırsın'],['yakin','Yakınlaştırsın']],oz.oteker)}<small>${oz.oteker==='yakin'?'Sayfada fareyle tutup sürükleyerek gezersin.':'Yakınlaştırmak için Ctrl tuşuna basılı tutup tekerleği çevir.'}</small></div>`,
 ayarlar:()=>`<div class="bs"><h1>Ayarlar</h1></div>
 ${anahtar('devam',ay.devam,'Kaldığın yerden devam et','Ana sayfada son açtığın notu gösterir')}
-<div class="gr"><b>Ders açılınca önce gelsin</b>${sg('donem',[['Vize','Vize'],['Final','Final']],ay.donem)}</div>
+<div class="gr"><b>Derste önce gelsin</b>${sg('donem',[['Vize','Vize'],['Final','Final']],ay.donem)}</div>
 ${document.fullscreenEnabled?`<div class="gr st"><span><b>Tam ekran</b><small>Tarayıcı çubuklarını gizler</small></span><button class="dg" data-tam>${document.fullscreenElement?'Çık':'Aç'}</button></div>`:''}
 <div class="gr st"><span><b>Kaldığın yeri sil</b><small>${son?'Sadece bu cihazdaki kayıt silinir':'Kayıtlı bir yer yok'}</small></span>${son?'<button class="dg" data-sil>Sil</button>':''}</div>
 <div class="gr"><b>Hakkında</b><p>Psikoloji 2. sınıf öğrencileri için hazırlanmış ücretsiz ders notları.</p><p style="margin-top:8px;color:var(--s)">Hazırlayanlar: Numan İsem ve Abdullah Muhammet Damar</p></div>`
@@ -279,6 +286,7 @@ async function tamDegis(){
 }
 const cik=()=>{if(yer.ic)history.back();else git({s:'ders',id:yer.id,donem:yer.donem||notBul(yer.id,yer.dosya).donem})};
 // soru bölümü sorular.html içinde çalışır
+const akSon=d=>{const l=d.notlar.filter(n=>n.tur==='akilli');let x;try{x=JSON.parse(localStorage.getItem(l[0].depo))}catch(e){}return l.find(n=>n.donem.toLowerCase()===x)||l.find(n=>n.donem===ay.donem)||l[0]};
 const testSay=(d,x)=>{const k=d.sorular?.[x];if(!k)return null;const v=Object.entries(oku('testler',{})).filter(([i,t])=>i.startsWith(d.id+'-'+x.toLowerCase()+'-')&&t.son).length;return{test:k[0],soru:k[1],biten:v}};
 function sorularAc(){
   const id=yer.id,f=$('akf'),no=oturum;
@@ -325,7 +333,7 @@ document.addEventListener('click',e=>{
   else if('sil' in x){if(b.classList.contains('em')){son=null;yerler={};yaz('son',null);yaz('yerler',yerler);ciz();haber('Kaldığın yer silindi')}else{b.classList.add('em');b.textContent='Evet, sil'}}
   else if('tam' in x)tamDegis();
   else if('not' in x)notAc(yer.id,bul(yer.id).notlar[+x.not].dosya);
-  else if('sorular' in x)git({s:'sorular',id:yer.id,donem:yer.donem,ic:1});
+  else if(x.sorular)git({s:'sorular',id:yer.id,donem:x.sorular,ic:1});
   else if('devam' in x)notAc(son.id,son.dosya);
   else if('cik' in x)cik();
   else if('yuz' in x)okur?.olcekle(1);
