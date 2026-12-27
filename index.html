@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-o="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -7,13 +7,13 @@
 <meta name="description" content="Psikoloji 2. sınıf ders notları, vize ve final.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2314171f'/%3E%3Cpath d='M18 76h64M20 71c16-2 17-42 30-42s14 40 30 42' fill='none' stroke='%23ffd35c' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-@font-face{font-family:Outfit;src:url(fonts/outfit-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:Outfit;src:url(fonts/outfit-latin-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-02BA,U+1E00-1EFF,U+20A0-20C0}
 :root{color-scheme:light;--z:#fff;--k:#f0f2f6;--t:#14171f;--s:#565e6d;--c:#dfe3ea;--v:#14171f;--on:#000;--a:#ffd35c;--ks:1}
 :root[data-tema=koyu]{color-scheme:dark;--z:#101318;--k:#1c212a;--t:#eef1f6;--s:#a4adbc;--c:#2f3743;--v:#262d39;--on:#fff}
 *{box-sizing:border-box;margin:0}
 html{font-size:16px}html[data-yazi=kucuk]{font-size:14.5px}html[data-yazi=buyuk]{font-size:18px}html[data-yazi=cok]{font-size:20px}
-body{background:var(--z);color:var(--t);font:400 1.05rem/1.4 Outfit,system-ui,sans-serif;min-height:100dvh;-webkit-tap-highlight-color:transparent}
+body{background:var(--z);color:var(--t);font:400 1.05rem/1.4 "DM Sans",system-ui,sans-serif;min-height:100dvh;-webkit-tap-highlight-color:transparent}
 button,input,a{font:inherit;color:inherit}button{border:0;background:none;padding:0;text-align:left;cursor:pointer;transition:background .15s}
 :focus-visible{outline:3px solid var(--t);outline-offset:2px}
 [hidden]{display:none!important}
@@ -75,12 +75,55 @@ h2{font-size:1.2rem;letter-spacing:-.01em;margin:28px 0 12px}
 .sk svg{box-sizing:content-box;padding:4px 18px;border-radius:16px;transition:background .15s}
 .sk [aria-current]{color:var(--t)}.sk [aria-current] svg{background:var(--a);color:#14171f}
 #ht{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--t);color:var(--z);border-radius:14px;padding:11px 18px;z-index:6;width:max-content;max-width:calc(100vw - 40px)}
+
+/* === geniş düzen === */
+.kap{max-width:1100px}.kap[data-s=ozel],.kap[data-s=ayarlar],.kap[data-s=ders]{max-width:760px}
+b,h1,h2{font-weight:700}
+.bas{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;margin-bottom:16px}
+.lg{width:50px;height:50px;border-radius:calc(15px*var(--ks));background:var(--a);color:#14171f;padding:9px}.lg svg{width:100%;display:block}
+.bas h1{font-size:1.45rem;line-height:1.1;letter-spacing:-.02em}.bas h1 small{display:block;font-weight:400;font-size:.95rem;letter-spacing:0;color:var(--s);margin-top:3px}
+.bas .ara{grid-column:1/-1;margin:0}
+@media(min-width:760px){.bas{grid-template-columns:auto 1fr minmax(260px,362px) auto;margin-bottom:26px}.bas .ara{grid-column:3;grid-row:1}.bas .yv{grid-column:4}}
+.pan{display:grid;grid-template-columns:1fr 128px;align-items:center;gap:0 8px;width:100%;background:var(--v);color:#fff;border-radius:calc(28px*var(--ks));padding:22px 20px;position:relative;overflow:hidden}
+[data-tema=koyu] .pan{background:#1f2532}:root:not([data-tema=koyu]) .pan{background:#1a1e2f}
+.pan .yz small{display:block;color:#cdd2de}.pan .yz b{display:block;font-size:clamp(1.55rem,3.4vw,2.15rem);line-height:1.08;letter-spacing:-.025em;margin:7px 0 6px}
+.pan .res{width:100%;display:block;overflow:visible}
+.pan .cu{display:block;margin-top:16px;grid-column:1/-1}
+.pan .dg2{grid-column:1/-1;margin-top:16px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--a);color:#14171f;border-radius:calc(26px*var(--ks));min-height:50px;padding:0 24px;font-weight:700}.pan .dg2 svg{width:14px}
+@media(min-width:760px){.pan{grid-template-columns:minmax(0,373px) 1fr auto;padding:14px 34px;min-height:172px}.pan .res{height:158px;grid-row:1/3;grid-column:2}.pan .cu{grid-column:1;grid-row:2;margin:0;align-self:start}.pan .yz{align-self:end;padding-bottom:14px}.pan .dg2{grid-column:3;grid-row:1/3;margin:0;align-self:center}.pan.bos .yz{align-self:center;padding:0;grid-row:1/3}}
+.dbas{display:flex;align-items:center;gap:6px;margin:24px 0 14px}.dbas h2{margin:0;font-size:1.4rem;letter-spacing:-.02em}.dbas h2+span{background:var(--k);color:var(--s);font-weight:600;font-size:.92rem;border-radius:9px;padding:3px 9px;margin:0 auto 0 4px}
+.kc{width:44px;height:44px;border-radius:calc(12px*var(--ks));display:grid;place-items:center;color:var(--s)}.kc .i{width:21px;height:21px}.kc:hover{color:var(--t)}.kc[aria-pressed=true]{background:var(--k);color:var(--t)}.kc.fv[aria-pressed=true] path,.im2[aria-pressed=true] path{fill:currentColor}
+.iz{gap:14px}
+.dr{--b:color-mix(in srgb,var(--r) 14%,var(--z));padding:18px 16px 16px;min-height:204px}
+.dr>svg{width:46px}.dr .ac{font-weight:700;font-size:1.1rem;letter-spacing:-.01em;line-height:1.22;margin:16px 0 13px;padding-right:0}
+.im2{position:absolute;right:8px;top:12px;width:44px;height:44px;display:grid;place-items:center;color:var(--ic)}.im2 .i{width:21px}
+.ch{gap:8px}.ch button{font-size:1.04rem;font-weight:700;min-height:48px;padding:0 24px;border-radius:calc(14px*var(--ks));background:color-mix(in srgb,var(--z) 88%,transparent);display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15}
+.dr:nth-child(n){min-height:204px}
+@media(max-width:639px){.dr{padding:16px 13px 13px}.ch button{flex:1;padding:0 6px}.dr:nth-child(5) .ch button{flex:0 1 50%}}
+@media(min-width:640px){.iz{gap:16px}.dr{padding:22px}.dr>svg{width:50px}.dr .ac{font-size:1.18rem}.im2{right:16px;top:18px}}
+[data-tema=acik]:not([data-kutu=dolu]) .dr{--b:var(--pb);--ic:var(--pk)}[data-tema=acik]:not([data-kutu=dolu]) .dr:hover{background:color-mix(in srgb,var(--r) 10%,var(--pb))}
+/* liste görünümü */
+.iz.liste{grid-template-columns:1fr;gap:10px}.liste .dr:nth-child(n){grid-column:1;min-height:0;display:grid;grid-template-columns:auto 1fr 44px;align-items:center;gap:12px 16px;padding:14px}
+.liste .dr>svg{margin:0;width:42px}.liste .dr .ac{margin:0}.liste .im2{position:relative;right:auto;top:auto;grid-column:3;grid-row:1}.liste .ch{grid-column:1/-1}
+@media(min-width:640px){.liste .dr:nth-child(n){grid-template-columns:auto 1fr 270px 44px;padding:14px 18px}.liste .ch{grid-column:3;grid-row:1}.liste .im2{grid-column:4}.liste .ch button{flex:1}}
+.im{text-align:center;padding-top:26px}
+@media(min-width:640px){.sk{padding-block:10px}.sk div{max-width:620px;gap:14px}.sk button{flex-direction:row;justify-content:center;gap:9px;font-size:1rem;font-weight:600;min-height:44px;border-radius:22px;padding:0}.sk svg{padding:0}.sk [aria-current]{background:var(--a);color:#14171f}}
+/* === Vize/Final kutuları === */
+[data-o="2"] .ch button{flex:1;min-height:54px;font-size:1.1rem}
+[data-o="3"] .ch button{flex:1;flex-direction:column;align-items:flex-start;gap:2px;min-height:66px;padding:0 16px;font-size:1.12rem}
+[data-o="3"] .ch button small{display:block;font-weight:500;font-size:.9rem;opacity:.75}
+@media(max-width:639px){[data-o="3"] .ch button{padding:0 11px}}
+[data-o="4"] .ch button{flex:1;min-height:52px;font-size:1.08rem;background:var(--r);color:var(--y)}
+[data-o="4"] .ch button+button{background:transparent;color:var(--ic);box-shadow:inset 0 0 0 2px var(--ic)}
+[data-o="4"][data-kutu=dolu] .ch button{background:var(--y);color:var(--r)}[data-o="4"][data-kutu=dolu] .ch button+button{background:transparent}
+.ch button:hover,[data-o] .ch button:hover{background:var(--t);color:var(--z);box-shadow:none}
 [data-hareket=yok] *{transition:none!important}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="kap"><main id="ana"></main></div>
+<!--SEC-->
+<div class="kap" id="kap"><main id="ana"></main></div>
 <nav class="sk" aria-label="Sayfalar"><div id="sk"></div></nav>
 <div id="ht" role="status" hidden></div>
 <script src="notlar.js"></script>
@@ -107,20 +150,34 @@ ders:'M12 6.500C10 5 7 4.500 3.500 4.500v13.500c3.500 0 6.500.5 8.500 2 2-1.500 
 ozel:'M12 3.500C9 7.500 6 10.500 6 14.500a6 6 0 0 0 12 0C18 10.500 15 7.500 12 3.500ZM12 17.500a3 3 0 0 0 3-3',
 ayar:'M4 7h9M18.500 7H20M4 17h1.500M11 17h9M15.700 4.300a2.700 2.700 0 1 0 0 5.400 2.700 2.700 0 0 0 0-5.400ZM8.300 14.300a2.700 2.700 0 1 0 0 5.400 2.700 2.700 0 0 0 0-5.400Z'};
 const OY='<i class="oy"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M2 1.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.800l-14-8.500A1 1 0 0 0 2 1.500Z"/></svg></i>';
-const devamHtml=s=>{const d=bul(s.id);return `<button class="de" data-devam style="${st(d)}"><i class="kp">${g(d.id)}</i><span><small>Kaldığın yerden devam et</small><b>${ad(d)}</b><small>${esc(s.donem+' '+s.baslik.toLocaleLowerCase('tr'))}${s.sayfa?', sayfa '+s.sayfa:''}</small></span>${OY}${s.sayfa&&s.toplam?`<span class="cu" style="--o:${s.sayfa/s.toplam*100}%"><i></i></span>`:''}</button>`};
-const kutu=d=>{const k=['Vize','Final'].filter(x=>d.notlar.some(n=>n.donem===x));return `<div class="dr" data-ad="${esc(d.ad.toLocaleLowerCase('tr'))}" style="${st(d)}">${g(d.id)}<button class="ac" data-ders="${d.id}">${ad(d)}</button><div class="ch">${k.map(x=>`<button data-ders="${d.id}" data-donem="${x}" aria-label="${ad(d)} ${x}">${x}</button>`).join('')||'<span>Yakında</span>'}</div></div>`};
+const YER='M7 4.500h10v15.500l-5-3.800-5 3.800Z',PSI='<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round" aria-hidden="true"><path d="M5 6.500c3 0 3 2 3 5 0 6 3 8.500 8 8.500s8-2.500 8-8.500c0-3 0-5 3-5M16 4.500v23M12 4.500h8M12 27.500h8"/></svg>';
+const kt=(x,y,w,h,c,u,a,ust)=>`<g transform="translate(${x} ${y}) rotate(${a})" stroke="#0d101b" stroke-width="2.500" stroke-linejoin="round">${ust?`<path fill="${u}" d="M9 1 34-19H${w+14}L${w} 1Z"/>`:''}<path fill="${c}" d="M${w} 0H12Q0 0 0 ${h/2}T12 ${h}H${w}V${h-5}H17Q9 ${h-5} 9 ${h/2}T17 5H${w}Z"/><path fill="#fff4dd" d="M${w-3} 5H17Q9 5 9 ${h/2}T17 ${h-5}H${w-3}Q${w-8} ${h/2} ${w-3} 5Z"/><path fill="none" stroke="#d9c49c" stroke-width="1.500" d="M20 ${h*.42}H${w-10}M22 ${h*.64}H${w-14}"/></g>`;
+const yl=(x,y,b,c='#ffd35c')=>`<path fill="${c}" d="M${x} ${y-b}Q${x+b*.18} ${y-b*.18} ${x+b} ${y}Q${x+b*.18} ${y+b*.18} ${x} ${y+b}Q${x-b*.18} ${y+b*.18} ${x-b} ${y}Q${x-b*.18} ${y-b*.18} ${x} ${y-b}Z"/>`;
+const klm=(x,y,a)=>`<g transform="translate(${x} ${y}) rotate(${a})" stroke="#0d101b" stroke-width="2.500" stroke-linejoin="round"><rect width="14" height="14" rx="4" fill="#ff8a70"/><rect x="12" width="8" height="14" fill="#e8ecf5"/><path fill="#ffc93f" d="M20 0h66v14H20z"/><path fill="#fff4dd" d="m86 0 20 7-20 7Z"/><path fill="#0d101b" d="m99 4.500 7 2.500-7 2.500Z"/></g>`;
+const fin=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})" stroke="#0d101b" stroke-width="2.500" stroke-linejoin="round"><path fill="none" stroke="#0d101b" stroke-width="10" d="M34 10h6a8 8 0 0 1 0 17h-6"/><path fill="none" stroke="#ff9d84" stroke-width="5" d="M34 10h6a8 8 0 0 1 0 17h-6"/><path fill="#ff9d84" d="M0 0h36v30a9 9 0 0 1-9 9H9a9 9 0 0 1-9-9Z"/><path fill="none" stroke="#ffffff99" stroke-linecap="round" d="M11-8q-5-6 0-11t0-11M23-8q-5-6 0-11t0-11"/></g>`;
+const golge=(x,w)=>`<ellipse cx="${x}" cy="157" rx="${w}" ry="7" fill="#0b0d17"/>`, yolc=d=>`<path fill="none" stroke="#fff" opacity=".42" stroke-width="1.800" stroke-dasharray="4 6" stroke-linecap="round" d="${d}"/>`;
+const RESIM={1:()=>golge(152,92)+yolc('M4 146C40 104 62 118 92 122M214 86C250 66 254 30 278 26c18-2 10 26-8 24-14-2-2-34 40-36')+kt(88,122,130,32,'#7f84e0','#a3a7f0',2)+'<path fill="#ff8a70" stroke="#0d101b" stroke-width="2.500" stroke-linejoin="round" d="m184 146 17 1-1 22-8-7-9 6Z"/>'+kt(74,90,132,32,'#f5b49a','#ffcdb9',-2)+kt(98,62,120,30,'#f5b22d','#ffdc78',-5,1)+klm(110,18,17)+yl(52,58,14)+yl(74,38,7,'#fff')+yl(226,20,8)+yl(258,104,11)+yl(276,88,5,'#fff'),
+2:()=>golge(150,104)+yolc('M8 40C40 10 66 30 60 50M240 40c20-30 48-20 52 6')+`<g stroke="#0d101b" stroke-width="2.500" stroke-linejoin="round"><path fill="#7f84e0" d="M44 60 150 70l106-10v90l-106 8-106-8Z"/><path fill="#fff4dd" d="M52 48c36-10 74-8 98 14v88c-24-18-62-20-98-12Z"/><path fill="#fffaf0" d="M248 48c-36-10-74-8-98 14v88c24-18 62-20 98-12Z"/><path fill="none" stroke="#d9c49c" stroke-width="3" stroke-linecap="round" d="M168 76c20-9 42-11 62-8M168 94c20-9 42-11 62-8M168 112c16-7 30-9 44-8"/><path fill="none" stroke="#4d53c4" stroke-width="6" stroke-linecap="round" d="M76 68c0 28 6 36 25 40s25-6 25-30M102 64l-2 64"/></g>`+klm(196,18,28)+yl(30,86,12)+yl(140,26,11)+yl(274,112,9)+yl(162,40,5,'#fff'),
+3:()=>golge(156,112)+`<path fill="#ffd35c" opacity=".2" d="M104 50 40 154h160l-46-92Z"/><g stroke="#0d101b" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round"><path fill="none" stroke-width="11" d="m232 146-6-62-62-52"/><path fill="none" stroke="#7f84e0" stroke-width="6" d="m232 146-6-62-62-52"/><circle cx="226" cy="84" r="8" fill="#ffd35c"/><path fill="#7f84e0" d="M206 154q0-11 12-11h28q12 0 12 11Z"/><circle cx="134" cy="59" r="13" fill="#fff4dd"/><path fill="#f5b22d" d="M98 50c4-30 30-44 58-28 14 8 16 24 8 44Z"/></g>`+kt(66,124,112,30,'#f5b49a','#ffcdb9',0)+kt(78,97,94,27,'#5fc79b','#8fe0bd',-2,1)+fin(22,116,.95)+yl(36,46,11)+yl(276,40,9)+yl(60,26,5,'#fff')+yl(284,100,5,'#fff'),
+4:()=>golge(150,116)+[[58,46,30,'#7f84e0'],[88,28,36,'#f5b49a'],[124,58,26,'#5fc79b'],[150,38,34,'#f5b22d']].map(([x,y,w,c])=>`<g stroke="#0d101b" stroke-width="2.500"><rect x="${x}" y="${y}" width="${w}" height="${155-y}" rx="4" fill="${c}"/><path stroke-width="3" opacity=".35" d="M${x+2} ${y+16}h${w-4}M${x+2} ${y+23}h${w-4}M${x+2} 138h${w-4}"/></g>`).join('')+`<g transform="rotate(-14 188 155)" stroke="#0d101b" stroke-width="2.500"><rect x="190" y="52" width="28" height="103" rx="4" fill="#ff8a70"/><path stroke-width="3" opacity=".35" d="M192 68h24M192 138h24"/></g>`+fin(234,116,1)+`<g transform="translate(18 0)" stroke="#0d101b" stroke-width="2.500" stroke-linejoin="round"><path fill="#5fc79b" d="M14 122C-10 110-8 88-4 82c12 6 20 20 18 40ZM16 122c-4-30 6-44 14-50 8 12 4 38-14 50Z"/><path fill="#fff4dd" d="M0 122h30l-4 33H4Z"/></g>`+yl(50,24,10)+yl(222,28,12)+yl(250,54,5,'#fff')+yl(140,16,6,'#fff')};
+const resim=()=>`<svg class="res" viewBox="0 0 304 172" aria-hidden="true">${RESIM[+document.documentElement.dataset.o||1]()}</svg>`;
+let fav=oku('favori',[]), goster=oku('gorunum','kutu'), sadeceFav=false;
+const pano=s=>{if(!s)return `<div class="pan bos"><span class="yz"><b>Hoş geldin</b><small>Dersini seç, notunu aç.</small></span>${resim()}</div>`;const d=bul(s.id);return `<button class="pan" data-devam><span class="yz"><small>Kaldığın yerden devam et</small><b>${ad(d)}</b><small>${esc(s.donem+' '+s.baslik.toLocaleLowerCase('tr'))}${s.sayfa?', sayfa '+s.sayfa:''}</small></span>${resim()}${s.sayfa&&s.toplam?`<span class="cu" style="--o:${s.sayfa/s.toplam*100}%"><i></i></span>`:''}<span class="dg2"><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M2 1.500v17a1 1 0 0 0 1.500.900l14-8.500a1 1 0 0 0 0-1.800l-14-8.500A1 1 0 0 0 2 1.500Z"/></svg>Devam et</span></button>`};
+const kutu=d=>{const k=['Vize','Final'].filter(x=>d.notlar.some(n=>n.donem===x));return `<div class="dr" data-ad="${esc(d.ad.toLocaleLowerCase('tr'))}" style="${st(d)};--pb:${PASTEL[d.id][0]};--pk:${PASTEL[d.id][1]}">${g(d.id)}<button class="ac" data-ders="${d.id}">${ad(d)}</button><button class="im2" data-fav="${d.id}" aria-pressed="${fav.includes(d.id)}" aria-label="${ad(d)} dersini kaydet">${ic(YER)}</button><div class="ch">${k.map(x=>`<button data-ders="${d.id}" data-donem="${x}" aria-label="${ad(d)} ${x}">${x}${document.documentElement.dataset.o==='3'?`<small>${d.notlar.filter(n=>n.donem===x).length} not</small>`:''}</button>`).join('')||'<span>Yakında</span>'}</div></div>`};
 const sg=(k,o,s)=>`<div class="sg">${o.map(([d,y])=>`<button data-sec="${k}" data-deg="${d}" aria-pressed="${d===s}">${y}</button>`).join('')}</div>`;
 const anahtar=(k,ac,b,a)=>`<div class="gr st"><span><b id="l-${k}">${b}</b><small>${a}</small></span><button class="sw" role="switch" aria-checked="${ac}" aria-labelledby="l-${k}" data-an="${k}"></button></div>`;
+const PASTEL={gelisim:['#fde4e2','#a82c37'],arastirma:['#ddf2e8','#17694a'],deneysel:['#e0ebff','#2553a0'],sosyal:['#ede5fb','#70409a'],istatistik:['#ffefcc','#8a5a00']};
 const RENK=[['#ffd35c','Sarı'],['#ff9478','Mercan'],['#6fdca8','Yeşil'],['#7ebcff','Mavi'],['#c5abff','Lila'],['#ffa3cf','Pembe']];
 const S={
-dersler:()=>`<div class="bs"><h1>Psikoloji<br>Akıllı Ders Notları</h1><button class="yv" data-gece aria-label="${koyu()?'Açık temaya geç':'Koyu temaya geç'}">${ic(koyu()?P.gunes:P.ay)}</button></div>
-<div class="ara">${ic(P.ara)}<input type="search" placeholder="Ders ara" aria-label="Ders ara"></div>${son&&ay.devam&&bul(son.id)?devamHtml(son):''}
-<h2>Dersler</h2><div class="iz">${D.map(kutu).join('')}</div><p class="yok" hidden>Bu isimde ders yok.</p>
-<p class="im">Hazırlayanlar: Numan İsem ve Abdullah Muhammet Damar</p>`,
+dersler:()=>{const l=sadeceFav?D.filter(d=>fav.includes(d.id)):D;return `<header class="bas"><div class="lg">${PSI}</div><h1>Psikoloji<small>Akıllı Ders Notları</small></h1><button class="yv" data-gece aria-label="${koyu()?'Açık temaya geç':'Koyu temaya geç'}">${ic(koyu()?P.gunes:P.ay)}</button><div class="ara">${ic(P.ara)}<input type="search" placeholder="Ders ara" aria-label="Ders ara"></div></header>
+${pano(son&&ay.devam&&bul(son.id)?son:null)}
+<div class="dbas"><h2>${sadeceFav?'Kaydettiklerin':'Dersler'}</h2><span>${l.length}</span><button class="kc fv" data-sfav aria-pressed="${sadeceFav}" aria-label="Sadece kaydettiklerim">${ic(YER)}</button><button class="kc" data-gor="kutu" aria-pressed="${goster==='kutu'}" aria-label="Kutu görünümü">${ic('M4.500 4.500h5.500v5.500H4.500ZM14 4.500h5.500v5.500H14ZM4.500 14h5.500v5.500H4.500ZM14 14h5.500v5.500H14Z')}</button><button class="kc" data-gor="liste" aria-pressed="${goster==='liste'}" aria-label="Liste görünümü">${ic('M9 6h11M9 12h11M9 18h11M4.500 6h.01M4.500 12h.01M4.500 18h.01')}</button></div>
+<div class="iz ${goster}">${l.map(kutu).join('')}</div><p class="yok" ${l.length?'hidden':''}>${l.length?'Bu isimde ders yok.':'Henüz ders kaydetmedin. Dersin sağ üstündeki işarete basınca burada görünür.'}</p>
+<p class="im">Hazırlayanlar: Numan İsem ve Abdullah Muhammet Damar</p>`},
 ders:()=>{const d=bul(yer.id),l=d.notlar.filter(n=>n.donem===yer.donem);return `<div class="bs"><button class="yv" data-git="dersler" aria-label="Derslere dön">${ic(P.geri)}</button></div><div class="kapak" style="${st(d)}">${g(d.id)}<b>${ad(d)}</b></div><div style="margin-top:14px">${sg('yer',[['Vize','Vize'],['Final','Final']],yer.donem)}</div>
 ${l.map(n=>`<a class="not" href="${esc(n.dosya)}" target="_blank" rel="noopener" data-not="${d.notlar.indexOf(n)}"><span><b>${esc(n.baslik)}</b>${n.sayfa?`<small>${n.sayfa} sayfa</small>`:''}</span>${ic(P.ok)}</a>`).join('')||`<p class="yok">${yer.donem} notları yakında burada olacak.</p>`}`},
 ozel:()=>`<div class="bs"><h1>Özelleştir</h1><button class="dg" data-ozsifir>Varsayılana dön</button></div>
-<div class="on" inert aria-hidden="true">${devamHtml(son||{id:'istatistik',donem:'Vize',baslik:'Ders Notu',sayfa:24,toplam:72})}<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">${D.slice(0,2).map(kutu).join('')}</div></div>
+<div class="on" inert aria-hidden="true">${pano(son||{id:'istatistik',donem:'Vize',baslik:'Ders Notu',sayfa:24,toplam:72})}<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px">${D.slice(0,2).map(kutu).join('')}</div></div>
 <div class="gr"><b>Tema</b>${sg('tema',[['acik','Açık'],['koyu','Koyu'],['cihaz','Cihazla aynı']],oz.tema)}</div>
 <div class="gr"><b>Vurgu rengi</b><div class="rk">${RENK.map(([r,a])=>`<button style="--x:${r}" data-sec="vurgu" data-deg="${r}" aria-label="${a}" aria-pressed="${r===oz.vurgu}">${ic(P.tik)}</button>`).join('')}</div></div>
 <div class="gr"><b>Ders kutuları</b>${sg('kutu',[['acik','Açık renk'],['dolu','Dolu renk']],oz.kutu)}</div>
@@ -138,7 +195,7 @@ let yer={s:'dersler'}, htz;
 const haber=m=>{$('ht').textContent=m;$('ht').hidden=false;clearTimeout(htz);htz=setTimeout(()=>$('ht').hidden=true,2600)};
 function ciz(){
   if(!S[yer.s]||(yer.s==='ders'&&!bul(yer.id)))yer={s:'dersler'};
-  $('ana').innerHTML=S[yer.s]();
+  $('kap').dataset.s=yer.s;$('ana').innerHTML=S[yer.s]();
   $('sk').innerHTML=[['dersler','Dersler','ders'],['ozel','Özelleştir','ozel'],['ayarlar','Ayarlar','ayar']].map(([s,a,i])=>`<button data-git="${s}" ${yer.s===s||(s==='dersler'&&yer.s==='ders')?'aria-current="page"':''}>${ic(P[i])}${a}</button>`).join('');
   document.title=({ozel:'Özelleştir | ',ayarlar:'Ayarlar | ',ders:yer.id?bul(yer.id).ad+' | ':''}[yer.s]||'')+'Psikoloji Akıllı Ders Notları';
 }
@@ -149,6 +206,9 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button,a');if(!b)return;const x=b.dataset;
   if(x.git)git({s:x.git});
   else if(x.ders)git({s:'ders',id:x.ders,donem:x.donem||ay.donem});
+  else if(x.fav){fav=fav.includes(x.fav)?fav.filter(i=>i!==x.fav):[...fav,x.fav];yaz('favori',fav);if(sadeceFav)ciz();else b.setAttribute('aria-pressed',fav.includes(x.fav))}
+  else if('sfav' in x){sadeceFav=!sadeceFav;ciz();document.querySelector('[data-sfav]').focus()}
+  else if(x.gor){goster=x.gor;yaz('gorunum',goster);ciz();document.querySelector(`[data-gor=${goster}]`).focus()}
   else if('gece' in x){oz.tema=koyu()?'acik':'koyu';kay()}
   else if(x.sec==='yer'){yer.donem=x.deg;ciz()}
   else if(x.sec==='donem'){ay.donem=x.deg;kay()}
