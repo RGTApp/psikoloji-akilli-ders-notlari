@@ -7,7 +7,9 @@ window.DERSLER = [
       { donem:'Vize',  baslik:'Konu Anlatımı', kapsam:'1.–7. haftalar, genetik, doğum öncesi', sayfa:66, dosya:'notlar/gelisim-vize-konu-anlatimi.pdf', kapak:'kapaklar/gelisim-vize.webp', renk:'#7a3fc0' },
       { donem:'Final', baslik:'Konu Anlatımı', kapsam:'11.–15. haftalar', sayfa:69, dosya:'notlar/gelisim-final-konu-anlatimi.pdf', kapak:'kapaklar/gelisim-final.webp', renk:'#d63a78' } ] },
   { id:'arastirma',  ad:'Davranış Bilimlerinde Araştırma Yöntemleri I', renk:'#1f7350', yazi:'#fff', notlar:[] },
-  { id:'deneysel',   ad:'Deneysel Psikoloji I: Öğrenme',                 renk:'#2b579b', yazi:'#fff', notlar:[] },
+  { id:'deneysel',   ad:'Deneysel Psikoloji I: Öğrenme',                 renk:'#2b579b', yazi:'#fff', akilli:'215 sayfa, 1080 soru, sınav provaları', sorular:{ Vize:[42,688], Final:[48,838] }, notlar:[
+      { donem:'Vize',  tur:'akilli', baslik:'Akıllı Not', kapsam:'80 sayfa, 540 soru, sınav provası',  dosya:'notlar/deneysel-akilli-not.html?vize',  depo:'dp1-sekme' },
+      { donem:'Final', tur:'akilli', baslik:'Akıllı Not', kapsam:'135 sayfa, 540 soru, sınav provası', dosya:'notlar/deneysel-akilli-not.html?final', depo:'dp1-sekme' } ] },
   { id:'sosyal',     ad:'Sosyal Psikoloji I',                            renk:'#75407f', yazi:'#fff', akilli:'151 sayfa, 690 soru, sınav provaları', sorular:{ Vize:[30,510], Final:[34,630] }, notlar:[
       { donem:'Vize',  tur:'akilli', baslik:'Akıllı Not', kapsam:'83 sayfa, 360 soru, sınav provası', dosya:'notlar/sosyal-akilli-not.html?vize',  depo:'sosyal-sekme' },
       { donem:'Final', tur:'akilli', baslik:'Akıllı Not', kapsam:'68 sayfa, 330 soru, sınav provası', dosya:'notlar/sosyal-akilli-not.html?final', depo:'sosyal-sekme' },

@@ -153,7 +153,7 @@ b,h1,h2{font-weight:700}
 .don h2{font-size:1.85rem;margin:0 0 14px;line-height:1.12;letter-spacing:-.02em;display:flex;align-items:baseline;gap:10px}.don h2 small{font-size:1rem;font-weight:500;letter-spacing:0;opacity:.78;line-height:1.25}.don p,.srb small{color:color-mix(in srgb,var(--t) 78%,transparent)}
 .pdf{display:grid;grid-template-columns:190px 1fr;gap:18px}.pdf>button{align-self:start}.pdf img{width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 10px 26px #0006;transition:transform .18s}.pdf>button:hover img{transform:translateY(-4px)}.pdf>div{display:flex;flex-direction:column;gap:5px}.pdf h3{font-size:1.25rem;letter-spacing:-.015em;line-height:1.15}.pdf .cu{display:block;background:color-mix(in srgb,var(--t) 16%,transparent);margin-top:4px}.dg3{margin-top:auto;padding-top:12px;display:grid;gap:9px}
 .srb{width:100%;margin-top:18px;background:color-mix(in srgb,var(--z) 62%,transparent);border-radius:calc(20px*var(--ks));padding:12px 18px 12px 12px;display:grid;grid-template-columns:74px 1fr auto;gap:14px;align-items:center;line-height:1.3}.srb:hover{background:var(--z)}.srb img{width:74px;height:auto;display:block}.srb b{font-size:1.15rem}.srb small{display:block}
-@media(max-width:760px){.kap[data-s=ders]{padding-inline:14px}.aks{grid-template-columns:104px 1fr;gap:14px;padding:18px}.aks .ek{width:104px;height:96px;border-width:4px}.aks .ek img{width:230px;max-width:none}.aks h2{font-size:1.45rem}.aks .bt{grid-column:1/-1}.iki{gap:10px}.don{padding:12px;border-radius:calc(22px*var(--ks))}.don h2{font-size:1.45rem;flex-direction:column;gap:2px;margin-bottom:10px}.don h2 small{font-size:.9rem;min-height:2.5em}.pdf{grid-template-columns:1fr;gap:10px}.don .bt{padding:0 8px}.srb{grid-template-columns:1fr;gap:6px;padding:12px;margin-top:10px}.srb img{width:84px}.srb>.i{display:none}}
+@media(max-width:760px){.kap[data-s=ders]{padding-inline:14px}.aks{grid-template-columns:104px 1fr;gap:14px;padding:18px}.aks .ek{width:104px;height:96px;border-width:4px}.aks .ek img{width:230px;max-width:none}.aks h2{font-size:1.45rem}.aks .bt{grid-column:1/-1}.iki{gap:10px}.don{padding:12px;border-radius:calc(22px*var(--ks))}.don h2{font-size:1.45rem;flex-direction:column;gap:2px;margin-bottom:10px}.don h2 small{font-size:.9rem;min-height:2.5em}.don h2 small:empty{display:none}.pdf{grid-template-columns:1fr;gap:10px}.don .bt{padding:0 8px}.srb{grid-template-columns:1fr;gap:6px;padding:12px;margin-top:10px}.srb img{width:84px}.srb>.i{display:none}}
 /* liste görünümü */
 .iz.liste{grid-template-columns:1fr;gap:10px}.liste .dr:nth-child(n){grid-column:1;min-height:0;display:grid;grid-template-columns:auto 1fr 44px;align-items:center;gap:12px 16px;padding:14px}
 .liste .dr>svg{margin:0;width:42px}.liste .dr .ac{margin:0}.liste .im2{position:relative;right:auto;top:auto;grid-column:3;grid-row:1}.liste .ch{grid-column:1/-1}
@@ -178,7 +178,7 @@ b,h1,h2{font-weight:700}
 <div class="kap" id="kap"><main id="ana"></main></div>
 <nav class="sk" aria-label="Sayfalar"><div id="sk"></div></nav>
 <div id="ht" role="status" hidden></div>
-<script src="notlar.js?v=4"></script>
+<script src="notlar.js?v=5"></script>
 <script>
 const $=i=>document.getElementById(i), D=window.DERSLER, bul=id=>D.find(d=>d.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -291,7 +291,7 @@ const testSay=(d,x)=>{const k=d.sorular?.[x];if(!k)return null;const v=Object.en
 function sorularAc(){
   const id=yer.id,f=$('akf'),no=oturum;
   window.SORULAR={ad:bul(id).ad,koyu:koyu(),cik,tam:tamDegis,tamda,tamVar:document.fullscreenEnabled,hazir:()=>{if(!f.parentNode.classList.contains('acik')){f.parentNode.classList.add('acik');f.contentWindow.focus()}},donem:x=>{if(no!==oturum||x===yer.donem)return;yer={...yer,donem:x};try{history.replaceState(yer,'',hash())}catch(e){}}};
-  f.src='sorular.html?v=2#'+id+'-'+yer.donem.toLowerCase();
+  f.src='sorular.html?v=3#'+id+'-'+yer.donem.toLowerCase();
 }
 // akıllı not kendi sayfasında çalışır, buradan yalnızca geri dönüş, tam ekran ve kaldığın yer alınır
 function akilliAc(){
