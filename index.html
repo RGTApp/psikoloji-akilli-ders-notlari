@@ -178,7 +178,7 @@ b,h1,h2{font-weight:700}
 <div class="kap" id="kap"><main id="ana"></main></div>
 <nav class="sk" aria-label="Sayfalar"><div id="sk"></div></nav>
 <div id="ht" role="status" hidden></div>
-<script src="notlar.js?v=5"></script>
+<script src="notlar.js?v=6"></script>
 <script>
 const $=i=>document.getElementById(i), D=window.DERSLER, bul=id=>D.find(d=>d.id===id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -291,7 +291,7 @@ const testSay=(d,x)=>{const k=d.sorular?.[x];if(!k)return null;const v=Object.en
 function sorularAc(){
   const id=yer.id,f=$('akf'),no=oturum;
   window.SORULAR={ad:bul(id).ad,koyu:koyu(),cik,tam:tamDegis,tamda,tamVar:document.fullscreenEnabled,hazir:()=>{if(!f.parentNode.classList.contains('acik')){f.parentNode.classList.add('acik');f.contentWindow.focus()}},donem:x=>{if(no!==oturum||x===yer.donem)return;yer={...yer,donem:x};try{history.replaceState(yer,'',hash())}catch(e){}}};
-  f.src='sorular.html?v=3#'+id+'-'+yer.donem.toLowerCase();
+  f.src='sorular.html?v=4#'+id+'-'+yer.donem.toLowerCase();
 }
 // akıllı not kendi sayfasında çalışır, buradan yalnızca geri dönüş, tam ekran ve kaldığın yer alınır
 function akilliAc(){
