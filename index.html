@@ -17,8 +17,8 @@ body{background:var(--z);color:var(--t);font:400 1.05rem/1.4 "DM Sans",system-ui
 button,input,a{font:inherit;color:inherit}button{border:0;background:none;padding:0;text-align:left;cursor:pointer;transition:background .15s}
 :focus-visible{outline:3px solid var(--t);outline-offset:2px}
 [hidden]{display:none!important}
-small{font-size:.92rem}b,h1,h2{font-weight:600}
-.kap{max-width:760px;min-height:100dvh;margin:auto;padding:16px 20px 112px;display:flex;flex-direction:column}
+.hiddenCanvasElement{display:none}small{font-size:.92rem}b,h1,h2{font-weight:600}
+.kap{max-width:760px;min-height:calc(100dvh - var(--ust,0px));margin:auto;padding:16px 20px 112px;display:flex;flex-direction:column}
 main{flex:1}
 .g{fill:none;stroke:currentColor;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;display:block;flex:none}.g .f{fill:currentColor;stroke:none}
 .i{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;display:block;width:23px;height:23px;flex:none}
@@ -57,7 +57,7 @@ h2{font-size:1.2rem;letter-spacing:-.01em;margin:28px 0 12px}
 .sg button{flex:1;min-height:44px;padding:4px 6px;border-radius:calc(12px*var(--ks));text-align:center;font-weight:500;color:var(--s);line-height:1.15}
 .sg button[aria-pressed=true]{background:var(--v);color:#fff}[data-tema=koyu] .sg button[aria-pressed=true]{background:#eef1f6;color:#14171f}
 /* okuyucu */
-.kap[data-s=oku]{max-width:none;padding:0;height:100dvh;min-height:0;overflow:hidden}.kap[data-s=oku]~.sk{display:none}.kap[data-s=oku] main{display:flex;flex-direction:column;min-height:0}
+.kap[data-s=oku]{max-width:none;padding:0;height:calc(100dvh - var(--ust,0px));min-height:0;overflow:hidden}.kap[data-s=oku]~.sk{display:none}.kap[data-s=oku] main{display:flex;flex-direction:column;min-height:0}
 .ok{background:var(--z);border-bottom:1px solid var(--c);display:flex;align-items:center;gap:8px;padding:8px 12px;flex:none}
 .ok .ad{flex:1;min-width:0;line-height:1.2}.ok .ad b,.ok .ad small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ok .ad small{color:var(--s)}
 .ok .yv{text-decoration:none}.ok .yv:hover{background:var(--c)}.ok .sf{display:flex;align-items:center;gap:6px;color:var(--s);font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -81,9 +81,11 @@ h2{font-size:1.2rem;letter-spacing:-.01em;margin:28px 0 12px}
 @media(hover:hover) and (pointer:fine){.okc.yana~.yon{display:grid}.okc.yana~.yon:disabled{display:none}}
 @media(max-width:820px){.arc{position:fixed;left:0;right:0;bottom:0;z-index:4;background:var(--z);border-top:1px solid var(--c);margin:0;padding:7px 12px calc(7px + env(safe-area-inset-bottom));gap:12px}.arc .yk{flex:1;min-width:0}.arc input{flex:1;min-width:0;width:0}.kap[data-s=oku] main{padding-bottom:calc(61px + env(safe-area-inset-bottom))}.arc .yk>.i{display:none}}
 @media(max-width:460px){.ok{gap:6px;padding-inline:10px}.ok .yv{width:42px;height:42px}.ok .ad b{font-size:.95rem;letter-spacing:-.02em}.ok .ad small{font-size:.84rem}.ok .sf{gap:4px;font-size:.95rem}.ok .sf input{width:44px}}
-.kap:is([data-s=akilli],[data-s=sorular]){max-width:none;padding:0;height:100dvh;min-height:0;overflow:hidden}.kap:is([data-s=akilli],[data-s=sorular])~.sk{display:none}.akf{position:relative;height:100dvh;background:#E2EAF4}/* çerçeve ekranı bir piksel eksik kaplar: tam kaplarsa tarayıcı onu ana sayfa sayıp adres çubuğunu üstüne kaydırıyor */.akf iframe{position:absolute;left:0;top:env(safe-area-inset-top,0px);width:100%;height:calc(100% - env(safe-area-inset-top,0px) - 1px);border:0;opacity:0}.akf:not(.ko){background-image:linear-gradient(#fff,#fff);background-size:100% env(safe-area-inset-top,0px);background-repeat:no-repeat}html:has(.akf){overflow:hidden;overscroll-behavior:none}.akf.acik iframe{opacity:1}.akf.ko{background:var(--z)}.akf .okd{color:#3c4456;min-height:100dvh}
+.kap:is([data-s=akilli],[data-s=sorular]){max-width:none;padding:0;height:calc(100dvh - var(--ust,0px));min-height:0;overflow:hidden}.kap:is([data-s=akilli],[data-s=sorular])~.sk{display:none}.akf{position:relative;height:calc(100dvh - var(--ust,0px));background:#E2EAF4}/* çerçeve ekranı bir piksel eksik kaplar: tam kaplarsa tarayıcı onu ana sayfa sayıp adres çubuğunu üstüne kaydırıyor */.akf iframe{position:absolute;left:0;top:env(safe-area-inset-top,0px);width:100%;height:calc(100% - env(safe-area-inset-top,0px) - 1px);border:0;opacity:0}.akf:not(.ko){background-image:linear-gradient(#fff,#fff);background-size:100% env(safe-area-inset-top,0px);background-repeat:no-repeat}html:has(.akf){overflow:hidden;overscroll-behavior:none}.akf.acik iframe{opacity:1}.akf.ko{background:var(--z)}.akf .okd{color:#3c4456;min-height:calc(100dvh - var(--ust,0px))}
 /* tam ekran okuma: çubuklar üstte durur, kendiliğinden kaybolur */
 .kap[data-tam] main{padding-bottom:0!important}.kap[data-tam] .ok{position:fixed;top:0;left:0;right:0;z-index:4;padding-top:max(8px,env(safe-area-inset-top))}
+/* tablette tarayıcı, tam ekranda adres çubuğunun alt kenarını ekranda bırakıyor: site o şeridin altından başlar */
+html[data-ust]{--ust:18px;scroll-padding-top:18px}html[data-ust] body{padding-top:18px}html[data-ust] body::before{content:'';position:fixed;top:0;left:0;right:0;height:18px;background:var(--z);z-index:7}html[data-ust]:has(.akf:not(.ko)) body::before{background:#fff}html[data-ust] .kap[data-tam] .ok{top:18px}
 .kap[data-tam] :is(.ok,.arc,.yon){transition:opacity .2s}.kap[data-tam].gizli .ok,.kap[data-tam].gizli .yon{opacity:0;pointer-events:none}.kap[data-tam].gizli .ok *{pointer-events:none}
 /* okuyucu arka planı */
 :root{--oa:color-mix(in srgb,var(--k) 70%,var(--c))}
@@ -276,7 +278,8 @@ async function okuyucuAc(){
   }catch(e){if(no===oturum)kap.innerHTML=`<div class="okd"><p>Not burada açılamadı. İnternetini kontrol edip yeniden dene ya da PDF olarak aç.</p><button class="dg" data-tekrar>Yeniden dene</button><a class="dg" href="${esc(dosya)}" target="_blank" rel="noopener">PDF olarak aç</a></div>`}
 }
 let gz;const cubuk=(ac,sure)=>{const k=$('kap');clearTimeout(gz);k.classList.toggle('gizli',!ac&&tamda());if(ac&&tamda()&&sure)gz=setTimeout(()=>cubuk(false),sure)};
-function tamUy(){const t=tamda(),k=$('kap'),o=yer.s==='oku';if(o&&t){if(!('tam' in k.dataset)){k.dataset.tam='';cubuk(true,2600)}}else{delete k.dataset.tam;k.classList.remove('gizli');clearTimeout(gz)}
+const tablet=navigator.maxTouchPoints>0&&/Android|Linux/.test(navigator.userAgent)&&Math.min(screen.width,screen.height)>=600;
+function tamUy(){document.documentElement.toggleAttribute('data-ust',tablet&&!!document.fullscreenElement);const t=tamda(),k=$('kap'),o=yer.s==='oku';if(o&&t){if(!('tam' in k.dataset)){k.dataset.tam='';cubuk(true,2600)}}else{delete k.dataset.tam;k.classList.remove('gizli');clearTimeout(gz)}
   document.querySelectorAll('.yv[data-tam]').forEach(b=>{b.innerHTML=ic(t?P.tamc:P.tam);b.title=t?'Tam ekrandan çık':'Tam ekran';b.setAttribute('aria-label',b.title)})}
 async function tamDegis(){
   if(document.fullscreenElement)await document.exitFullscreen();
@@ -344,7 +347,7 @@ document.addEventListener('click',e=>{
 function kay(){const o=document.activeElement,k=o&&o.dataset?[o.dataset.sec,o.dataset.deg,o.dataset.an]:[];yaz('ozel',oz);yaz('ayar',ay);uygula();ciz();
   const y=k[0]?`[data-sec="${k[0]}"][data-deg="${k[1]}"]`:k[2]?`[data-an="${k[2]}"]`:'';if(y)document.querySelector(y)?.focus({preventScroll:true})}
 addEventListener('scroll',()=>{if((yer.s==='akilli'||yer.s==='sorular')&&(scrollY||scrollX))scrollTo(0,0)});
-document.addEventListener('fullscreenchange',()=>{if(yer.s==='ayarlar')ciz();else tamUy()});
+document.addEventListener('fullscreenchange',()=>{tamUy();if(yer.s==='ayarlar')ciz()});
 document.addEventListener('mousemove',e=>{if(yer.s!=='oku'||!tamda())return;const b=e.target.closest?.('.ok,.yon');if(b)cubuk(true);else if(e.clientY<80||$('okc').classList.contains('yana')&&(e.clientX<110||e.clientX>innerWidth-110))cubuk(true,1800);else if(!$('kap').classList.contains('gizli')&&!gz)cubuk(true,1200)});
 document.addEventListener('focusin',e=>{if(yer.s==='oku'&&tamda()&&e.target.closest('.ok')&&e.target.matches(':focus-visible'))cubuk(true,4000)});
 document.addEventListener('keydown',e=>{if(yer.s!=='oku'||!okur||e.ctrlKey||e.metaKey||e.altKey||e.target.matches('input'))return;const t=e.key;
