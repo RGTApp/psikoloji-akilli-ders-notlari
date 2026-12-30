@@ -17,10 +17,14 @@ const ic=p=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>`
 su.innerHTML=`<button class="su-b" type="button" data-su="geri" aria-label="Derse dön" title="Derse dön">${ic('M15 5l-7 7 7 7')}</button><b>${K.ad}</b>${P.document.fullscreenEnabled?'<button class="su-b" type="button" data-su="tam"></button>':''}`;
 document.body.prepend(su);
 const tb=su.querySelector('[data-su=tam]'),tamda=()=>!!P.document.fullscreenElement;
+// tek tam ekran var, o da sitenin: not ikinci bir tam ekran açmaz, yalnızca kendi açtığını kapatır
+if(P.document.fullscreenEnabled){let acan=0;
+  Object.defineProperty(document,'fullscreenElement',{configurable:true,get:()=>tamda()?document.documentElement:null});
+  document.documentElement.requestFullscreen=async()=>{if(!tamda()){await P.document.documentElement.requestFullscreen({navigationUI:'hide'});acan=1}};
+  document.exitFullscreen=async()=>{if(acan&&tamda())await P.document.exitFullscreen();acan=0}}
 const uy=()=>{if(!tb)return;const t=tamda();tb.innerHTML=ic(t?'M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5':'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5');tb.title=t?'Tam ekrandan çık':'Tam ekran';tb.setAttribute('aria-label',tb.title)};
 uy();P.document.addEventListener('fullscreenchange',uy);addEventListener('pagehide',()=>P.document.removeEventListener('fullscreenchange',uy));
-su.addEventListener('click',async e=>{const b=e.target.closest('[data-su]');if(!b)return;if(b.dataset.su==='geri')return K.cik();
-  if(document.fullscreenElement){await document.exitFullscreen();if(tamda())await P.document.exitFullscreen()}else K.tam()});
+su.addEventListener('click',e=>{const b=e.target.closest('[data-su]');if(!b)return;if(b.dataset.su==='geri')return K.cik();K.tam()});
 // kaldığın yer
 const sinav=()=>document.body.dataset.s,no=x=>+(x.dataset.sn||x.dataset.p),sayfalar=s=>[...document.querySelectorAll(`#sinav-${s} :is(.syf,.syf-kapak,.sayfa)`)].filter(no);
 let l={},son='',eskiY=scrollY,bek;
@@ -31,6 +35,8 @@ const bul=()=>{const s=sinav(),d=l[s]||(l[s]=sayfalar(s));if(!d.length)return;le
 const kay=()=>{const y=scrollY;if(Math.abs(y-eskiY)>8){document.body.classList.toggle('su-gizli',y>eskiY&&y>120);eskiY=y}clearTimeout(bek);bek=setTimeout(bul,140)};
 const basla=()=>{addEventListener('scroll',kay,{passive:true});document.querySelector('.sekme')?.addEventListener('click',()=>setTimeout(()=>document.body.classList.remove('su-gizli'),80));new MutationObserver(()=>{clearTimeout(bek);bek=setTimeout(bul,140)}).observe(document.body,{attributes:true,attributeFilter:['data-s','class']});
   document.querySelector('main').addEventListener('animationend',()=>{clearTimeout(bek);bek=setTimeout(bul,60)});addEventListener('keyup',()=>{clearTimeout(bek);bek=setTimeout(bul,140)});bul();K.hazir()};
+// çerçevenin zemini notun zeminiyle aynı kalır
+const cer=P.document.querySelector('.akf'),zem=()=>{cer.style.backgroundColor=getComputedStyle(document.body).getPropertyValue('--zm')};zem();new MutationObserver(zem).observe(document.body,{attributes:true,attributeFilter:['data-zemin']});
 const p=K.sayfa>1&&sayfalar(sinav()).find(x=>no(x)===K.sayfa);
 if(!p)basla();
 else if(document.body.classList.contains('tekli')){history.replaceState(null,'','#'+p.id);const a=document.createElement('a');a.href='#'+p.id;a.hidden=true;document.body.append(a);a.click();a.remove();basla()}
